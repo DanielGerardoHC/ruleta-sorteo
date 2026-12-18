@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ruleta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0f0b1e;
+    --card: rgba(255, 255, 255, 0.06);
+    --line: rgba(255, 255, 255, 0.14);
+    --text: #f4f1ff;
+    --muted: #a59fc4;
+    --gold: #ffcc33;
+    --pink: #ff4f8b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    font-family: "Inter", system-ui, sans-serif;
+    color: var(--text);
+    background:
+      radial-gradient(circle at 15% 20%, rgba(255, 79, 139, 0.22), transparent 40%),
+      radial-gradient(circle at 85% 80%, rgba(80, 120, 255, 0.22), transparent 45%),
+      radial-gradient(circle at 60% 10%, rgba(255, 204, 51, 0.10), transparent 35%),
+      var(--bg);
+    background-attachment: fixed;
+    overflow-x: hidden;
+  }
+  main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: 48px;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 36px 24px;
+    align-items: center;
+    min-height: 100vh;
+  }
+  @media (max-width: 900px) {
+    main { grid-template-columns: 1fr; gap: 32px; padding: 28px 18px; }
+  }
+
+  /* ---------- Rueda ---------- */
+  .stage { display: flex; flex-direction: column; align-items: center; gap: 24px; }
+  h1 {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 800;
+    font-size: clamp(2rem, 4.5vw, 3rem);
+    letter-spacing: -0.03em;
+    background: linear-gradient(90deg, var(--gold), var(--pink), #8f7bff);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .prize-chip {
+    display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center;
+    padding: 10px 18px;
+    border-radius: 999px;
+    background: rgba(255, 204, 51, 0.1);
+    border: 1px solid rgba(255, 204, 51, 0.4);
+    font-size: 0.95rem;
+  }
+  .prize-chip .lbl { color: var(--muted); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; }
+  .prize-chip .name { font-weight: 700; color: var(--gold); }
+  .prize-chip .left { color: var(--muted); font-size: 0.85rem; }
+  .prize-chip.done { background: rgba(61, 220, 151, 0.1); border-color: rgba(61, 220, 151, 0.45); }
+  .prize-chip.done .name { color: #3ddc97; }
+
+  /* Letrero con el nombre que pasa bajo la flecha */
+  .ticker {
+    position: relative;
+    width: min(520px, 86vw); height: 64px;
+    display: flex; align-items: center; justify-content: center; gap: 12px;
+    padding: 0 22px;
+    border-radius: 18px;
+    background: rgba(0, 0, 0, 0.38);
+    border: 1px solid var(--line);
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 800;
+    font-size: clamp(1.15rem, 3.2vw, 1.7rem);
+    letter-spacing: -0.01em;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .ticker::after {
+    content: "";
+    position: absolute; bottom: -9px; left: 50%;
+    width: 16px; height: 16px;
+    transform: translateX(-50%) rotate(45deg);
+    background: #150f2b;
+    border-right: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    transition: border-color 0.2s;
+  }
+  .ticker .dot { flex: none; width: 14px; height: 14px; border-radius: 50%; box-shadow: 0 0 10px currentColor; }
+  .ticker .txt { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ticker .unit { flex: none; max-width: 40%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-family: "Inter", sans-serif; font-weight: 500; font-size: 0.55em; color: var(--muted); }
+  .ticker.idle .unit { display: none; }
+  .ticker.idle .dot { display: none; }
+  .ticker.idle .txt { color: var(--muted); font-weight: 600; font-size: 0.85em; }
+  .ticker.stopped { border-color: rgba(255, 204, 51, 0.8); box-shadow: 0 0 30px rgba(255, 204, 51, 0.35); animation: tickerPop 0.5s cubic-bezier(.2, 1.6, .4, 1); }
+  .ticker.stopped::after { border-color: rgba(255, 204, 51, 0.8); }
+  .ticker.stopped .txt { color: var(--gold); }
+  @keyframes tickerPop { 0% { transform: scale(1); } 40% { transform: scale(1.06); } 100% { transform: scale(1); } }
+
+  .wheel-wrap { position: relative; width: min(520px, 86vw); aspect-ratio: 1; margin-top: 6px; }
+  .wheel-wrap::before {
+    content: "";
+    position: absolute; inset: -12px;
+    border-radius: 50%;
+    background: conic-gradient(var(--gold), var(--pink), #8f7bff, #33d6ff, var(--gold));
+    filter: blur(22px);
+    opacity: 0.4;
+  }
+  canvas#wheel {
+    position: relative;
+    width: 100%; height: 100%;
+    border-radius: 50%;
+    box-shadow: 0 0 0 8px #1d1638, 0 0 0 11px rgba(255, 204, 51, 0.75), 0 30px 80px rgba(0, 0, 0, 0.55);
+  }
+  .pointer {
+    position: absolute; top: -16px; left: 50%;
+    width: 0; height: 0;
+    transform: translateX(-50%);
+    border-left: 16px solid transparent;
+    border-right: 16px solid transparent;
+    border-top: 30px solid var(--pink);
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.5));
+    transform-origin: 50% 0;
+    z-index: 2;
+  }
+  .pointer.tick { animation: tick 0.1s ease-out; }
+  @keyframes tick {
+    0%, 100% { transform: translateX(-50%) rotate(0); }
+    40% { transform: translateX(-50%) rotate(-14deg); }
+  }
+  .hub {
+    position: absolute; top: 50%; left: 50%;
+    width: 17%; aspect-ratio: 1;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    border: none;
+    background: radial-gradient(circle at 35% 30%, #fff6cf, var(--gold) 45%, #d48a00);
+    box-shadow: 0 0 0 5px #1d1638, 0 8px 22px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    font: 800 clamp(0.8rem, 2vw, 1.05rem) "Bricolage Grotesque", sans-serif;
+    letter-spacing: 0.05em;
+    color: #2a1a00;
+    z-index: 1;
+    transition: transform 0.15s;
+  }
+  .hub:hover:not(:disabled) { transform: translate(-50%, -50%) scale(1.05); }
+  .hub:disabled { cursor: default; filter: grayscale(0.4) brightness(0.85); }
+
+  .spin-btn {
+    font: 800 1.15rem "Bricolage Grotesque", sans-serif;
+    padding: 14px 52px;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--gold), #ff9d3d);
+    color: #1a0f00;
+    box-shadow: 0 10px 30px rgba(255, 170, 51, 0.3);
+    cursor: pointer;
+    transition: opacity 0.15s, transform 0.15s;
+  }
+  .spin-btn:hover:not(:disabled) { transform: translateY(-2px); }
+  .spin-btn:disabled { opacity: 0.4; cursor: default; }
+  .sub { color: var(--muted); font-size: 0.9rem; min-height: 1.2em; }
+
+  /* ---------- Ganadores ---------- */
+  .panel {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 22px;
+    backdrop-filter: blur(14px);
+    display: flex; flex-direction: column; gap: 14px;
+    max-height: calc(100vh - 72px);
+  }
+  .panel h2 {
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted);
+  }
+  .panel h2 span { color: var(--gold); letter-spacing: 0; }
+  .winners { list-style: none; display: flex; flex-direction: column; gap: 8px; overflow: auto; }
+  .winners li {
+    display: flex; align-items: center; gap: 12px;
+    padding: 12px;
+    border-radius: 14px;
+    background: rgba(0, 0, 0, 0.25);
+  }
+  .winners li.new { animation: pop 0.6s cubic-bezier(.2, 1.6, .4, 1); box-shadow: 0 0 0 1px rgba(255, 204, 51, 0.5); }
+  @keyframes pop { from { transform: scale(0.85); opacity: 0; } to { transform: none; opacity: 1; } }
+  .winners .n {
+    flex: none; width: 28px; height: 28px; border-radius: 50%;
+    display: grid; place-items: center;
+    background: linear-gradient(135deg, var(--gold), #ff9d3d);
+    color: #1a0f00; font-weight: 700; font-size: 0.8rem;
+  }
+  .winners .who { font-weight: 600; word-break: break-word; }
+  .winners .unit { color: var(--muted); font-size: 0.8rem; margin-top: 1px; word-break: break-word; }
+  .winners .what { color: var(--gold); font-size: 0.85rem; margin-top: 2px; word-break: break-word; }
+  .empty { color: var(--muted); font-size: 0.9rem; text-align: center; padding: 26px 0; }
+
+  /* ---------- Revelación del ganador ---------- */
+  .reveal {
+    position: fixed; inset: 0;
+    z-index: 50;
+    display: grid; place-items: center;
+    overflow: hidden;
+    background: radial-gradient(circle at 50% 45%, #2b1a5e 0%, #120b2a 55%, #07040f 100%);
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.35s;
+  }
+  .reveal.show { opacity: 1; pointer-events: auto; }
+  .reveal .flash {
+    position: absolute; inset: 0;
+    background: radial-gradient(circle, #fff 0%, rgba(255, 230, 150, 0.8) 30%, transparent 70%);
+    opacity: 0;
+  }
+  .reveal.show .flash { animation: flash 0.9s ease-out; }
+  @keyframes flash { 0% { opacity: 0; } 12% { opacity: 1; } 100% { opacity: 0; } }
+  .rays {
+    position: absolute; top: 50%; left: 50%;
+    width: 220vmax; height: 220vmax;
+    transform: translate(-50%, -50%);
+    background: repeating-conic-gradient(from 0deg, rgba(255, 204, 51, 0.13) 0deg 6deg, transparent 6deg 18deg);
+    mask-image: radial-gradient(circle, #000 0%, transparent 45%);
+    -webkit-mask-image: radial-gradient(circle, #000 0%, transparent 45%);
+    animation: rays 30s linear infinite;
+  }
+  @keyframes rays { to { transform: translate(-50%, -50%) rotate(360deg); } }
+  .halo {
+    position: absolute; top: 50%; left: 50%;
+    width: 70vmin; height: 70vmin;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 204, 51, 0.35), rgba(255, 79, 139, 0.18) 45%, transparent 70%);
+    filter: blur(10px);
+    animation: breathe 3s ease-in-out infinite;
+  }
+  @keyframes breathe { 50% { transform: translate(-50%, -50%) scale(1.12); opacity: 0.8; } }
+  canvas#fx { position: absolute; inset: 0; pointer-events: none; }
+
+  .reveal-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 24px;
+    max-width: min(1000px, 94vw);
+  }
+  .kicker {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 800;
+    font-size: clamp(1rem, 2.4vw, 1.4rem);
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: #fff3c4;
+    text-shadow: 0 0 18px rgba(255, 204, 51, 0.8);
+    opacity: 0;
+  }
+  .reveal.show .kicker { animation: dropIn 0.7s 0.25s cubic-bezier(.2, 1.4, .4, 1) forwards; }
+  @keyframes dropIn { from { opacity: 0; transform: translateY(-30px) scale(0.9); letter-spacing: 0.8em; } to { opacity: 1; transform: none; } }
+
+  .r-name {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 800;
+    font-size: clamp(2.6rem, 9vw, 6.5rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin: 22px 0 26px;
+    word-spacing: 0.12em;
+  }
+  /* cada palabra es un bloque: el salto de línea ocurre entre palabras, nunca a mitad de un apellido */
+  .r-name .word { display: inline-block; margin: 0 0.14em; }
+  .r-name .ch {
+    display: inline-block;
+    opacity: 0;
+    background: linear-gradient(100deg, #ffe58a 0%, #ffcc33 25%, #fff8dc 45%, #ff9de0 60%, #ffcc33 80%, #ffe58a 100%);
+    background-size: 300% 100%;
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    filter: drop-shadow(0 0 18px rgba(255, 204, 51, 0.55));
+  }
+  .reveal.show .r-name .ch {
+    animation: letter 0.7s cubic-bezier(.2, 1.5, .4, 1) forwards, shimmer 3.5s linear infinite;
+  }
+  @keyframes letter {
+    0% { opacity: 0; transform: translateY(40px) scale(0.3) rotate(-12deg); filter: blur(12px); }
+    100% { opacity: 1; transform: none; filter: blur(0) drop-shadow(0 0 18px rgba(255, 204, 51, 0.55)); }
+  }
+  @keyframes shimmer { from { background-position: 0% 0; } to { background-position: 300% 0; } }
+
+  .r-prize {
+    display: inline-flex; align-items: center; gap: 14px;
+    padding: 14px 28px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, rgba(255, 204, 51, 0.22), rgba(255, 79, 139, 0.22));
+    border: 1.5px solid rgba(255, 220, 120, 0.7);
+    box-shadow: 0 0 40px rgba(255, 204, 51, 0.35), inset 0 0 20px rgba(255, 255, 255, 0.08);
+    font-size: clamp(1.05rem, 2.6vw, 1.5rem);
+    font-weight: 700;
+    opacity: 0;
+  }
+  .r-prize .gift { font-size: 1.6em; display: inline-block; }
+  .r-prize small { display: block; font-size: 0.6em; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: #ffe8a3; text-align: left; }
+  .reveal.show .r-prize { animation: rise 0.8s var(--prize-delay, 1.2s) cubic-bezier(.2, 1.5, .4, 1) forwards; }
+  .reveal.show .r-prize .gift { animation: wiggle 1.4s calc(var(--prize-delay, 1.2s) + 0.6s) ease-in-out infinite; }
+  @keyframes rise { from { opacity: 0; transform: translateY(30px) scale(0.8); } to { opacity: 1; transform: none; } }
+  @keyframes wiggle { 0%, 100% { transform: rotate(0); } 20% { transform: rotate(-14deg) scale(1.1); } 40% { transform: rotate(10deg); } 60% { transform: rotate(-6deg); } }
+
+  .r-extra { color: #cfc8ef; margin-top: 18px; font-size: 1rem; opacity: 0; min-height: 1.2em; }
+  .reveal.show .r-extra { animation: fade 0.6s calc(var(--prize-delay, 1.2s) + 0.4s) forwards; }
+  .r-btn {
+    margin-top: 34px;
+    padding: 14px 44px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    font: 600 1rem "Inter", sans-serif;
+    cursor: pointer;
+    opacity: 0;
+    backdrop-filter: blur(6px);
+  }
+  .r-btn:hover { background: rgba(255, 255, 255, 0.2); }
+  .reveal.show .r-btn { animation: fade 0.6s calc(var(--prize-delay, 1.2s) + 1s) forwards; }
+  @keyframes fade { to { opacity: 1; } }
+</style>
+</head>
+<body>
+
+<main>
+  <section class="stage">
+    <h1>Ruleta</h1>
+    <div class="prize-chip" id="prizeChip" style="display:none"></div>
+    <div class="ticker idle" id="ticker"><span class="dot" id="tickerDot"></span><span class="txt" id="tickerTxt">¿Quién ganará?</span><span class="unit" id="tickerUnit"></span></div>
+    <div class="wheel-wrap">
+      <div class="pointer" id="pointer"></div>
+      <canvas id="wheel" width="1040" height="1040"></canvas>
+      <button class="hub" id="hubBtn">GIRAR</button>
+    </div>
+    <button class="spin-btn" id="spinBtn">Girar</button>
+    <div class="sub" id="sub"></div>
+  </section>
+
+  <aside class="panel">
+    <h2>Ganadores <span id="winCount"></span></h2>
+    <ul class="winners" id="winners"></ul>
+  </aside>
+</main>
+
+<div class="reveal" id="reveal">
+  <div class="flash"></div>
+  <div class="rays"></div>
+  <div class="halo"></div>
+  <canvas id="fx"></canvas>
+  <div class="reveal-content">
+    <div class="kicker">✦ ¡Tenemos ganador! ✦</div>
+    <div class="r-name" id="rName"></div>
+    <div class="r-prize" id="rPrize"><span class="gift">🎁</span><span><small>Se lleva</small><span id="rPrizeName"></span></span></div>
+    <div class="r-extra" id="rExtra"></div>
+    <div><button class="r-btn" id="rClose">Continuar</button></div>
+  </div>
+</div>
+
+<script src="shared.js"></script>
+<script>
+(() => {
+  const PALETTE = ["#ff4f8b", "#ffcc33", "#8f7bff", "#33d6ff", "#3ddc97", "#ff8a3d", "#c45bff", "#4f7dff", "#ff5f5f", "#2ec4b6"];
+  const TAU = Math.PI * 2;
+  const $ = (id) => document.getElementById(id);
+  const canvas = $("wheel");
+  const ctx = canvas.getContext("2d");
+  const pointer = $("pointer");
+
+  let state = Ruleta.load();
+  Ruleta.save(state);          // deja la configuración inicial guardada
+  let rotation = 0;
+  let spinning = false;
+  let lastWinnerId = null;
+
+  // ================== Rueda ==================
+  function colorFor(i, n) {
+    let c = PALETTE[i % PALETTE.length];
+    if (n > 1 && i === n - 1 && c === PALETTE[0]) c = PALETTE[1];
+    return c;
+  }
+  function truncate(text, maxWidth) {
+    if (ctx.measureText(text).width <= maxWidth) return text;
+    let t = text;
+    while (t.length > 1 && ctx.measureText(t + "…").width > maxWidth) t = t.slice(0, -1);
+    return t + "…";
+  }
+  function drawWheel() {
+    const size = canvas.width, r = size / 2;
+    const entries = state.entries;
+    ctx.clearRect(0, 0, size, size);
+    ctx.save();
+    ctx.translate(r, r);
+    const n = entries.length;
+    if (!n) {
+      ctx.fillStyle = "#1d1638";
+      ctx.beginPath(); ctx.arc(0, 0, r, 0, TAU); ctx.fill();
+      ctx.fillStyle = "#a59fc4";
+      ctx.font = `500 ${size * 0.032}px Inter, sans-serif`;
+      ctx.textAlign = "center";
+      ctx.fillText("Sin participantes", 0, r * 0.42);
+      ctx.restore();
+      return;
+    }
+    ctx.rotate(rotation);
+    const arc = TAU / n;
+    const fontSize = Math.max(13, Math.min(size * 0.036, arc * r * 0.6));
+    const showText = arc * r * 0.7 >= 10;
+    for (let i = 0; i < n; i++) {
+      const start = -Math.PI / 2 + i * arc;
+      ctx.fillStyle = colorFor(i, n);
+      ctx.beginPath();
+      ctx.moveTo(0, 0);
+      ctx.arc(0, 0, r, start, start + arc);
+      ctx.closePath();
+      ctx.fill();
+      if (n > 1) {
+        ctx.strokeStyle = "rgba(255,255,255,0.45)";
+        ctx.lineWidth = n > 60 ? 1 : 3;
+        ctx.stroke();
+      }
+      if (showText) {
+        ctx.save();
+        ctx.rotate(start + arc / 2);
+        ctx.textAlign = "right";
+        ctx.textBaseline = "middle";
+        ctx.font = `700 ${fontSize}px "Bricolage Grotesque", Inter, sans-serif`;
+        ctx.fillStyle = "#1a0f00";
+        ctx.fillText(truncate(entries[i].label, r * 0.7), r * 0.9, 0);
+        ctx.restore();
+      }
+    }
+    ctx.restore();
+  }
+
+  // ================== Interfaz ==================
+  function render() {
+    const cp = Ruleta.currentPrize(state);
+    const pool = Ruleta.prizePool(state);
+    const chip = $("prizeChip");
+    chip.className = "prize-chip";
+    chip.innerHTML = "";
+    if (state.prizeMode === "random" && pool.remaining > 0) {
+      chip.style.display = "";
+      const lbl = document.createElement("span"); lbl.className = "lbl"; lbl.textContent = "Por sortear";
+      const name = document.createElement("span"); name.className = "name";
+      name.textContent = `🎁 ${pool.remaining} regalo${pool.remaining === 1 ? "" : "s"}`;
+      const left = document.createElement("span"); left.className = "left"; left.textContent = `de ${pool.total}`;
+      chip.append(lbl, name, left);
+    } else if (cp.prize) {
+      chip.style.display = "";
+      const lbl = document.createElement("span"); lbl.className = "lbl"; lbl.textContent = "En juego";
+      const name = document.createElement("span"); name.className = "name"; name.textContent = "🎁 " + cp.prize.name;
+      const left = document.createElement("span"); left.className = "left";
+      left.textContent = `quedan ${cp.prize.remaining} de ${cp.prize.qty}`;
+      chip.append(lbl, name, left);
+    } else if (cp.allGone) {
+      chip.style.display = "";
+      chip.classList.add("done");
+      chip.innerHTML = '<span class="name">✓ Todos los premios fueron entregados</span>';
+    } else {
+      chip.style.display = "none";
+    }
+
+    const blocked = spinning || !state.entries.length || !!cp.allGone;
+    $("spinBtn").disabled = blocked;
+    $("hubBtn").disabled = blocked;
+    $("sub").textContent = state.entries.length
+      ? `${state.entries.length} participante${state.entries.length === 1 ? "" : "s"}`
+      : "";
+
+    const ul = $("winners");
+    ul.innerHTML = "";
+    $("winCount").textContent = state.winners.length || "";
+    if (!state.winners.length) ul.innerHTML = '<div class="empty">Aún no hay ganadores</div>';
+    state.winners.slice().reverse().forEach((w, i, arr) => {
+      const li = document.createElement("li");
+      if (w.id === lastWinnerId) li.classList.add("new");
+      const n = document.createElement("span"); n.className = "n"; n.textContent = arr.length - i;
+      const box = document.createElement("div");
+      const who = document.createElement("div"); who.className = "who"; who.textContent = w.label;
+      box.appendChild(who);
+      const unit = Ruleta.unitOf(w, state.unitField);
+      if (unit) { const u = document.createElement("div"); u.className = "unit"; u.textContent = unit; box.appendChild(u); }
+      if (w.prizeName) {
+        const what = document.createElement("div"); what.className = "what"; what.textContent = "🎁 " + w.prizeName;
+        box.appendChild(what);
+      }
+      li.append(n, box);
+      ul.appendChild(li);
+    });
+    drawWheel();
+    if (!spinning && ticker.classList.contains("idle")) showTicker(0, "idle");
+  }
+
+  // Cambios hechos desde la administración (otra pestaña)
+  Ruleta.onChange((s) => {
+    if (spinning) return;
+    const changed = JSON.stringify(s.entries.map((e) => e.label)) !== JSON.stringify(state.entries.map((e) => e.label));
+    state = s;
+    if (changed) rotation = 0;
+    render();
+    schedulePrefetch();
+  });
+
+  // ================== Letrero ==================
+  const ticker = $("ticker"), tickerTxt = $("tickerTxt"), tickerDot = $("tickerDot"), tickerUnit = $("tickerUnit");
+  function showTicker(i, mode) {
+    const n = state.entries.length;
+    ticker.className = "ticker " + mode;
+    if (mode === "idle" || !n) { tickerTxt.textContent = n ? "¿Quién ganará?" : "Sin participantes"; return; }
+    tickerTxt.textContent = state.entries[i].label;
+    tickerUnit.textContent = Ruleta.unitOf(state.entries[i], state.unitField);
+    tickerDot.style.background = tickerDot.style.color = colorFor(i, n);
+  }
+
+  // ================== Giro ==================
+  // Fases: acelera → gira a toda velocidad mientras se prepara la voz → frena en un tiempo fijo
+  const OMEGA = TAU / 420;      // velocidad máxima (radianes por ms)
+  const ACCEL_MS = 450;
+  const MIN_SPIN_MS = 1100;     // tiempo mínimo girando antes de empezar a frenar
+  const DECEL_MS = 2800;        // el frenado siempre dura lo mismo → sabemos cuándo se detiene
+  const MAX_WAIT_MS = 9000;     // espera máxima por la voz de Gemini
+  const SUSPENSE_MS = 250;
+  const PEGS_MAX = 24;          // clavijas por vuelta para el sonido
+  const TICK_MIN_MS = 55;       // máximo ~18 clics por segundo a toda velocidad      // pausa entre que se detiene y aparece el ganador
+
+  const indexAtPointer = (rot) => {
+    const n = state.entries.length;
+    const a = ((-rot % TAU) + TAU) % TAU;
+    return Math.floor(a / (TAU / n)) % n;
+  };
+
+  function spin() {
+    if (spinning) return;
+    state = Ruleta.load();
+    const cp = Ruleta.currentPrize(state);
+    if (!state.entries.length || cp.allGone) { render(); return; }
+    closeReveal();
+    ensureAudio();
+    spinning = true;
+    showTicker(indexAtPointer(rotation), "spinning");
+    render();
+
+    const entries = state.entries;
+    const n = entries.length, arc = TAU / n;
+    const idx = Ruleta.randomInt(n);
+    const winner = entries[idx];
+    const prize = Ruleta.drawPrize(state); // al azar entre todos los que quedan (o en orden, según la administración)
+
+    // El ganador se envía a Gemini en cuanto empieza el giro
+    const plan = prepareVoice(winner, prize);
+
+    const target = idx * arc + arc * (0.12 + Ruleta.randomFloat() * 0.76);
+    const startRot = rotation;
+    const t0 = performance.now();
+    let lastIdx = indexAtPointer(rotation);
+    // Clavijas del sonido: una por nombre si son pocos, máximo 24 por vuelta (como una ruleta real)
+    const pegs = Math.min(n, PEGS_MAX);
+    const pegAt = (rot) => Math.floor(rot / (TAU / pegs));
+    let lastPeg = pegAt(rotation), lastTickAt = 0;
+    let decel = null; // { t, rot0, dist, k, stopAt, revealAt }
+
+    const freeAngle = (el) => el <= ACCEL_MS
+      ? OMEGA * el * el / (2 * ACCEL_MS)
+      : OMEGA * ACCEL_MS / 2 + OMEGA * (el - ACCEL_MS);
+
+    function startDecel(now) {
+      const rot0 = rotation;
+      const current = ((rot0 % TAU) + TAU) % TAU;
+      let delta = ((TAU - target) - current) % TAU;
+      if (delta < 0) delta += TAU;
+      // distancia mínima para frenar suave desde la velocidad máxima
+      const d0 = (OMEGA * DECEL_MS) / 3.2;
+      const dist = delta + TAU * Math.max(0, Math.ceil((d0 - delta) / TAU));
+      const k = (OMEGA * DECEL_MS) / dist; // empata la velocidad actual con la curva de frenado
+      const stopAt = now + DECEL_MS;
+      let revealAt = stopAt + SUSPENSE_MS;
+
+      // La primera parte de la frase termina justo cuando la ruleta se detiene
+      const r = plan && plan.result;
+      if (r && r.introBuf) {
+        const dur = r.introBuf.duration * 1000;
+        const introStart = Math.max(now, stopAt - dur + 150);
+        playAt(r.introBuf, introStart);
+        plan.introPlayed = true;
+        revealAt = Math.max(revealAt, introStart + dur + 120);
+      }
+      decel = { t: now, rot0, dist, k, stopAt, revealAt };
+    }
+
+    function frame(now) {
+      const el = now - t0;
+      if (!decel) {
+        rotation = startRot + freeAngle(el);
+        const voiceReady = !plan || plan.result;
+        if (el >= MIN_SPIN_MS && (voiceReady || el >= MAX_WAIT_MS)) startDecel(now);
+      } else {
+        const u = Math.min(1, (now - decel.t) / DECEL_MS);
+        rotation = decel.rot0 + decel.dist * (1 - Math.pow(1 - u, decel.k));
+      }
+      drawWheel();
+      const i = indexAtPointer(rotation);
+      if (i !== lastIdx) { lastIdx = i; showTicker(i, "spinning"); }
+      const peg = pegAt(rotation);
+      if (peg !== lastPeg) {
+        lastPeg = peg;
+        if (now - lastTickAt >= TICK_MIN_MS) { lastTickAt = now; tick(); }
+      }
+
+      if (decel && now >= decel.stopAt) {
+        showTicker(idx, "stopped");
+        setTimeout(() => finish(winner, prize, plan), Math.max(0, decel.revealAt - performance.now()));
+        return;
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+
+  function finish(winner, prize, plan) {
+    const record = {
+      id: Ruleta.uid(),
+      entryId: winner.id,
+      label: winner.label,
+      data: winner.data || null,
+      prizeId: prize ? prize.id : null,
+      prizeName: prize ? prize.name : null,
+      at: new Date().toISOString(),
+    };
+    state = Ruleta.update((s) => {
+      // Comprobación final: el premio todavía tiene unidades disponibles
+      if (record.prizeId) {
+        const p = s.prizes.find((x) => x.id === record.prizeId);
+        if (!p || Ruleta.deliveredCount(s, p.id) >= p.qty) {
+          const next = Ruleta.drawPrize(s);
+          record.prizeId = next ? next.id : null;
+          record.prizeName = next ? next.name : null;
+        }
+      }
+      s.winners.push(record);
+      if (s.removeWinner) s.entries = s.entries.filter((e) => e.id !== winner.id);
+    });
+    lastWinnerId = record.id;
+    spinning = false;
+    showReveal(record, plan);
+    setTimeout(() => { if (!spinning) showTicker(0, "idle"); }, 600);
+    rotation = 0;
+    render();
+    schedulePrefetch();
+  }
+
+  // ================== Audio ==================
+  let audio = null;
+  let sources = [];
+  function ensureAudio() {
+    if (!audio) { try { audio = new (window.AudioContext || window.webkitAudioContext)(); } catch { audio = null; } }
+    if (audio && audio.state === "suspended") audio.resume();
+  }
+  // Reproduce un audio en un instante exacto (en tiempo de performance.now)
+  function playAt(buf, perfTime) {
+    if (!audio || !buf) return;
+    const src = audio.createBufferSource();
+    const gain = audio.createGain();
+    gain.gain.value = 1.4;
+    src.buffer = buf;
+    src.connect(gain).connect(audio.destination);
+    src.start(audio.currentTime + Math.max(0, (perfTime - performance.now()) / 1000));
+    sources.push(src);
+    src.onended = () => { sources = sources.filter((s) => s !== src); };
+  }
+  function stopVoice() {
+    sources.forEach((s) => { try { s.stop(); } catch {} });
+    sources = [];
+    if ("speechSynthesis" in window) speechSynthesis.cancel();
+  }
+  // Clic seco de la lengüeta golpeando una clavija (ruido corto filtrado)
+  let clickNoise = null;
+  function tick() {
+    pointer.classList.remove("tick"); void pointer.offsetWidth; pointer.classList.add("tick");
+    if (!audio) return;
+    if (!clickNoise) {
+      const len = Math.floor(audio.sampleRate * 0.03);
+      clickNoise = audio.createBuffer(1, len, audio.sampleRate);
+      const d = clickNoise.getChannelData(0);
+      for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 4);
+    }
+    const t = audio.currentTime;
+    const src = audio.createBufferSource();
+    src.buffer = clickNoise;
+    src.playbackRate.value = 0.9 + Math.random() * 0.2;
+    const bp = audio.createBiquadFilter();
+    bp.type = "bandpass"; bp.frequency.value = 2200 + Math.random() * 400; bp.Q.value = 1.2;
+    const body = audio.createOscillator();      // pequeño cuerpo grave para que suene a madera/plástico
+    body.type = "sine"; body.frequency.setValueAtTime(420, t); body.frequency.exponentialRampToValueAtTime(180, t + 0.03);
+    const g = audio.createGain(), gb = audio.createGain();
+    g.gain.value = 0.55;
+    gb.gain.setValueAtTime(0.12, t); gb.gain.exponentialRampToValueAtTime(0.0001, t + 0.035);
+    src.connect(bp).connect(g).connect(audio.destination);
+    body.connect(gb).connect(audio.destination);
+    src.start(t); body.start(t); body.stop(t + 0.04);
+  }
+  function magicSound(vol = 1) {
+    if (!audio) return;
+    const now = audio.currentTime;
+    const sweep = audio.createOscillator(), sg = audio.createGain();
+    sweep.type = "sine";
+    sweep.frequency.setValueAtTime(300, now);
+    sweep.frequency.exponentialRampToValueAtTime(2400, now + 0.5);
+    sg.gain.setValueAtTime(0.0001, now);
+    sg.gain.exponentialRampToValueAtTime(0.06 * vol, now + 0.1);
+    sg.gain.exponentialRampToValueAtTime(0.0001, now + 0.6);
+    sweep.connect(sg).connect(audio.destination);
+    sweep.start(now); sweep.stop(now + 0.65);
+    [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((f, i) => {
+      const o = audio.createOscillator(), g = audio.createGain();
+      const t = now + 0.35 + i * 0.09;
+      o.type = i % 2 ? "triangle" : "sine";
+      o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(0.07 * vol, t + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + 1.6);
+      o.connect(g).connect(audio.destination);
+      o.start(t); o.stop(t + 1.7);
+    });
+    for (let i = 0; i < 10; i++) {
+      const o = audio.createOscillator(), g = audio.createGain();
+      const t = now + 0.8 + Math.random() * 1.2;
+      o.type = "sine";
+      o.frequency.value = 2000 + Math.random() * 2500;
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(0.025 * vol, t + 0.01);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + 0.25);
+      o.connect(g).connect(audio.destination);
+      o.start(t); o.stop(t + 0.3);
+    }
+  }
+
+  // ================== Voz ==================
+  // Caché de audios ya generados (la primera parte de la frase se prepara por adelantado)
+  const clipCache = new Map();
+  const clipKey = (text, v) => [v.model, v.voice, v.style, text].join("|");
+  function clipBytes(text, v, signal) {
+    const key = clipKey(text, v);
+    if (!clipCache.has(key)) {
+      const p = Ruleta.geminiTTS(text, v, signal);
+      clipCache.set(key, p);
+      p.catch(() => clipCache.delete(key));
+    }
+    return clipCache.get(key);
+  }
+  async function getClip(text, v, signal) {
+    const bytes = await clipBytes(text, v, signal);
+    return Ruleta.bytesToBuffer(bytes, audio);
+  }
+
+  function prepareVoice(winner, prize) {
+    if (!state.voice.enabled) return null;
+    // Misma voz para las dos partes del anuncio; si está en "aleatoria", cambia en cada giro
+    const v = { ...state.voice, voice: Ruleta.pickVoice(state.voice.voice) };
+    const parts = Ruleta.splitAnnouncement(v, v.shortName ? Ruleta.shortName(Ruleta.speakableName(winner)) : Ruleta.speakableName(winner), prize ? prize.name : "", Ruleta.unitOf(winner, state.unitField));
+    const plan = { parts, result: null, introPlayed: false };
+    if (!v.apiKey || !audio) {
+      plan.result = { introBuf: null, outroBuf: null };
+      return plan;
+    }
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 20000);
+    const get = (text) => !text ? Promise.resolve(null)
+      : getClip(text, v, ctrl.signal).catch((e) => { console.warn("Voz de Gemini:", e.message); return null; });
+    Promise.all([get(parts.intro), get(parts.outro)]).then(([introBuf, outroBuf]) => {
+      clearTimeout(timer);
+      plan.result = { introBuf, outroBuf };
+    });
+    return plan;
+  }
+
+  // Al aparecer el ganador: suena su nombre
+  function speakWinner(plan, atPerf) {
+    if (!plan) return;
+    const r = plan.result;
+    if (r && r.outroBuf) { playAt(r.outroBuf, atPerf); return; }
+    // respaldo: voz del navegador
+    const text = plan.introPlayed ? plan.parts.outro : plan.parts.full;
+    if (text) setTimeout(() => Ruleta.browserSpeak(text), Math.max(0, atPerf - performance.now()));
+  }
+
+  // Genera por adelantado la introducción del premio en juego y del siguiente
+  let prefetchTimer = null;
+  function schedulePrefetch() {
+    clearTimeout(prefetchTimer);
+    prefetchTimer = setTimeout(async () => {
+      const v = state.voice;
+      // con voz aleatoria no se adelanta nada: cada anuncio genera sus dos partes durante el giro
+      if (!v.enabled || !v.apiKey || v.voice === "random") return;
+      const available = Ruleta.prizeStatus(state).filter((p) => p.remaining > 0);
+      // al azar: cualquiera puede salir → se preparan todos (hasta 20 tipos); en orden: el actual y el siguiente
+      const list = state.prizeMode === "order" ? available.slice(0, 2) : available.slice(0, 20);
+      const names = list.length ? list.map((p) => p.name) : (state.prizes.length ? [] : [""]);
+      for (const name of names) {               // uno por uno, sin saturar a Gemini
+        const { intro } = Ruleta.splitAnnouncement(v, "-", name);
+        if (!intro || clipCache.has(clipKey(intro, v))) continue;
+        await clipBytes(intro, v).catch(() => {});
+      }
+    }, 1500);
+  }
+
+  let currentRevealId = null;
+
+  // ================== Revelación ==================
+  let fxStop = null;
+
+  function showReveal(rec, plan) {
+    const nameEl = $("rName");
+    nameEl.innerHTML = "";
+    // Letra por letra, agrupadas por palabra y con espacio real entre nombres y apellidos
+    const words = rec.label.trim().split(/\s+/);
+    const chars = words.join("");
+    const step = Math.min(0.06, 1.1 / Math.max(chars.length, 1));
+    let i = 0;
+    words.forEach((word, wi) => {
+      if (wi > 0) nameEl.appendChild(document.createTextNode(" "));
+      const w = document.createElement("span");
+      w.className = "word";
+      for (const c of word) {
+        const s = document.createElement("span");
+        s.className = "ch";
+        s.textContent = c;
+        const d = (0.3 + i++ * step).toFixed(3);
+        s.style.animationDelay = `${d}s, ${d}s`;
+        w.appendChild(s);
+      }
+      nameEl.appendChild(w);
+    });
+    const prizeDelay = 0.3 + chars.length * step + 0.35;
+    $("reveal").style.setProperty("--prize-delay", `${prizeDelay.toFixed(2)}s`);
+
+    if (rec.prizeName) {
+      $("rPrize").style.display = "";
+      $("rPrizeName").textContent = rec.prizeName;
+    } else {
+      $("rPrize").style.display = "none";
+    }
+    let extra = "";
+    if (rec.data && typeof rec.data === "object") {
+      extra = Object.values(rec.data)
+        .filter((v) => v !== null && typeof v !== "object" && String(v).trim() && String(v) !== rec.label)
+        .join("  ·  ");
+    }
+    $("rExtra").textContent = extra;
+
+    const el = $("reveal");
+    el.classList.remove("show");
+    void el.offsetWidth;
+    el.classList.add("show");
+    currentRevealId = rec.id;
+    magicSound(plan ? 0.45 : 1);
+    if (fxStop) fxStop();
+    fxStop = startFx();
+    speakWinner(plan, performance.now() + 120);
+  }
+
+  function closeReveal() {
+    $("reveal").classList.remove("show");
+    currentRevealId = null;
+    stopVoice();
+    if (fxStop) { fxStop(); fxStop = null; }
+  }
+
+  // Fuegos artificiales, confeti y estrellas
+  function startFx() {
+    const c = $("fx"), g = c.getContext("2d");
+    const dpr = Math.min(devicePixelRatio || 1, 2);
+    const resize = () => { c.width = innerWidth * dpr; c.height = innerHeight * dpr; g.setTransform(dpr, 0, 0, dpr, 0, 0); };
+    resize();
+    addEventListener("resize", resize);
+    const W = () => innerWidth, H = () => innerHeight;
+    const colors = ["#ffcc33", "#ff4f8b", "#8f7bff", "#33d6ff", "#3ddc97", "#ffffff", "#ff9d3d"];
+    const rockets = [], sparks = [], confetti = [], stars = [];
+    let alive = true, lastLaunch = 0;
+    const t0 = performance.now();
+
+    for (let i = 0; i < 70; i++) stars.push({ x: Math.random() * W(), y: Math.random() * H(), r: Math.random() * 1.8 + 0.4, p: Math.random() * TAU });
+
+    function burstConfetti(n) {
+      for (let i = 0; i < n; i++) {
+        const fromLeft = i % 2 === 0;
+        confetti.push({
+          x: fromLeft ? -10 : W() + 10, y: H() * (0.55 + Math.random() * 0.3),
+          vx: (fromLeft ? 1 : -1) * (6 + Math.random() * 10), vy: -(8 + Math.random() * 12),
+          w: 6 + Math.random() * 7, h: 9 + Math.random() * 9,
+          rot: Math.random() * TAU, vr: (Math.random() - 0.5) * 0.35,
+          col: colors[Math.floor(Math.random() * colors.length)], life: 0,
+        });
+      }
+    }
+    function launch() {
+      rockets.push({
+        x: W() * (0.15 + Math.random() * 0.7), y: H() + 10,
+        vx: (Math.random() - 0.5) * 2, vy: -(H() / 70 + Math.random() * 4),
+        targetY: H() * (0.12 + Math.random() * 0.35),
+        col: colors[Math.floor(Math.random() * colors.length)],
+      });
+    }
+    function explode(r) {
+      const n = 70 + Math.floor(Math.random() * 40);
+      const ring = Math.random() < 0.35;
+      for (let i = 0; i < n; i++) {
+        const a = (i / n) * TAU + Math.random() * 0.1;
+        const sp = ring ? 5.5 : 1.5 + Math.random() * 5;
+        sparks.push({
+          x: r.x, y: r.y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp,
+          life: 1, decay: 0.008 + Math.random() * 0.012,
+          col: Math.random() < 0.2 ? "#ffffff" : r.col, size: 1.5 + Math.random() * 1.8,
+        });
+      }
+    }
+
+    burstConfetti(160);
+    setTimeout(() => alive && burstConfetti(120), 1400);
+
+    function frame(now) {
+      if (!alive) { g.clearRect(0, 0, W(), H()); return; }
+      const el = now - t0;
+      g.clearRect(0, 0, W(), H());
+
+      for (const s of stars) {
+        s.p += 0.05;
+        g.globalAlpha = 0.25 + 0.75 * Math.abs(Math.sin(s.p));
+        g.fillStyle = "#fff6d8";
+        g.beginPath(); g.arc(s.x, s.y, s.r, 0, TAU); g.fill();
+      }
+      g.globalAlpha = 1;
+
+      if (el < 7000 && now - lastLaunch > 380 + Math.random() * 300) { launch(); if (Math.random() < 0.4) launch(); lastLaunch = now; }
+
+      g.globalCompositeOperation = "lighter";
+      for (let i = rockets.length - 1; i >= 0; i--) {
+        const r = rockets[i];
+        r.x += r.vx; r.y += r.vy; r.vy *= 0.985;
+        g.fillStyle = r.col;
+        g.beginPath(); g.arc(r.x, r.y, 2.5, 0, TAU); g.fill();
+        sparks.push({ x: r.x, y: r.y, vx: (Math.random() - 0.5) * 0.6, vy: Math.random() * 1.2, life: 0.6, decay: 0.03, col: "#ffd27a", size: 1.2 });
+        if (r.y <= r.targetY || r.vy > -1.5) { explode(r); rockets.splice(i, 1); }
+      }
+      for (let i = sparks.length - 1; i >= 0; i--) {
+        const p = sparks[i];
+        p.vx *= 0.97; p.vy = p.vy * 0.97 + 0.06;
+        p.x += p.vx; p.y += p.vy; p.life -= p.decay;
+        if (p.life <= 0) { sparks.splice(i, 1); continue; }
+        g.globalAlpha = Math.min(1, p.life * 1.4);
+        g.fillStyle = p.col;
+        g.beginPath(); g.arc(p.x, p.y, p.size, 0, TAU); g.fill();
+      }
+      g.globalCompositeOperation = "source-over";
+      g.globalAlpha = 1;
+
+      for (let i = confetti.length - 1; i >= 0; i--) {
+        const p = confetti[i];
+        p.vy += 0.32; p.vx *= 0.985; p.x += p.vx; p.y += p.vy; p.rot += p.vr; p.life++;
+        if (p.y > H() + 40) { confetti.splice(i, 1); continue; }
+        g.save(); g.translate(p.x, p.y); g.rotate(p.rot);
+        g.fillStyle = p.col;
+        g.fillRect(-p.w / 2, -p.h / 2, p.w, p.h * Math.abs(Math.cos(p.life * 0.12)));
+        g.restore();
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+    return () => { alive = false; removeEventListener("resize", resize); };
+  }
+
+  // ================== Eventos ==================
+  $("spinBtn").addEventListener("click", spin);
+  $("hubBtn").addEventListener("click", spin);
+  $("rClose").addEventListener("click", closeReveal);
+  addEventListener("keydown", (e) => {
+    if (e.key === "Escape") { closeReveal(); return; }
+    if (e.code === "Space" || e.code === "Enter") {
+      e.preventDefault();
+      if ($("reveal").classList.contains("show")) closeReveal();
+      else spin();
+    }
+  });
+
+  render();
+  schedulePrefetch();
+  if (document.fonts) document.fonts.ready.then(drawWheel);
+})();
+</script>
+</body>
+</html>

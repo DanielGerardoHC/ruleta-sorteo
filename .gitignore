@@ -1,0 +1,15 @@
+# ── Nunca se publican ───────────────────────────────
+# Credenciales del servidor
+.env
+.env.*
+# Datos reales de participantes (información personal)
+datos/
+# Usuario y contraseña (hash) del login del sitio
+docker/htpasswd
+
+# ── Sistema / editores ──────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/

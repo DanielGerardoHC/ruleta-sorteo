@@ -1,0 +1,10 @@
+[
+  { "nombre": "Ana Torres", "correo": "ana.torres@ejemplo.com", "area": "Cultura" },
+  { "nombre": "Luis Pérez", "correo": "luis.perez@ejemplo.com", "area": "Comunicaciones" },
+  { "nombre": "María Gómez", "correo": "maria.gomez@ejemplo.com", "area": "Administración" },
+  { "nombre": "Carlos Ruiz", "correo": "carlos.ruiz@ejemplo.com", "area": "Cultura" },
+  { "nombre": "Sofía Díaz", "correo": "sofia.diaz@ejemplo.com", "area": "Eventos" },
+  { "nombre": "Jorge Ramírez", "correo": "jorge.ramirez@ejemplo.com", "area": "Finanzas" },
+  { "nombre": "Valentina Rojas", "correo": "valentina.rojas@ejemplo.com", "area": "Eventos" },
+  { "nombre": "Diego Morales", "correo": "diego.morales@ejemplo.com", "area": "Comunicaciones" }
+]

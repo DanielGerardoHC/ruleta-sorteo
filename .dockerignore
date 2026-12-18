@@ -1,0 +1,7 @@
+# Solo entra a la imagen lo necesario. Nunca: .env, datos personales, pruebas, scripts locales.
+*
+!docker/
+!index.html
+!shared.js
+!xlsx.js
+!admin/

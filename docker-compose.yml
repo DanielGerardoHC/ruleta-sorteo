@@ -1,0 +1,16 @@
+networks:
+  nginx:
+    external: true
+
+services:
+  app:
+    build: .
+    image: rifa-mc:18122026-2
+    container_name: rifa-mc
+    restart: always
+    expose:
+      - 80
+    networks:
+      nginx:
+        aliases:
+          - rifa-mc

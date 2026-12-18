@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<title>Administración · Ruleta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0f0b1e;
+    --card: rgba(255, 255, 255, 0.05);
+    --line: rgba(255, 255, 255, 0.13);
+    --text: #f4f1ff;
+    --muted: #a59fc4;
+    --gold: #ffcc33;
+    --pink: #ff4f8b;
+    --ok: #3ddc97;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    font-family: "Inter", system-ui, sans-serif;
+    color: var(--text);
+    background:
+      radial-gradient(circle at 10% 0%, rgba(255, 79, 139, 0.16), transparent 40%),
+      radial-gradient(circle at 90% 100%, rgba(80, 120, 255, 0.16), transparent 45%),
+      var(--bg);
+    background-attachment: fixed;
+  }
+  header {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    max-width: 1200px; margin: 0 auto; padding: 28px 24px 8px;
+  }
+  h1 {
+    font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 1.8rem; letter-spacing: -0.02em;
+    background: linear-gradient(90deg, var(--gold), var(--pink));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  header p { color: var(--muted); font-size: 0.9rem; margin-top: 2px; }
+  .open-link {
+    padding: 11px 20px; border-radius: 999px;
+    background: linear-gradient(90deg, var(--gold), #ff9d3d); color: #1a0f00;
+    font-weight: 700; text-decoration: none; font-size: 0.92rem;
+  }
+  main {
+    max-width: 1200px; margin: 0 auto; padding: 18px 24px 60px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start;
+  }
+  @media (max-width: 920px) { main { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+    padding: 22px; display: flex; flex-direction: column; gap: 14px;
+    backdrop-filter: blur(12px);
+  }
+  .card.wide { grid-column: 1 / -1; }
+  .card h2 { font-size: 1.05rem; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+  .card h2 .badge { margin-left: auto; font-size: 0.8rem; font-weight: 600; color: var(--gold); background: rgba(255, 204, 51, 0.12); padding: 4px 10px; border-radius: 999px; }
+  .hint { color: var(--muted); font-size: 0.84rem; line-height: 1.5; }
+
+  .btn {
+    padding: 10px 14px; border-radius: 10px;
+    border: 1px solid var(--line); background: rgba(255, 255, 255, 0.07); color: var(--text);
+    font: 600 0.86rem "Inter", sans-serif; cursor: pointer; white-space: nowrap;
+  }
+  .btn:hover:not(:disabled) { background: rgba(255, 255, 255, 0.14); }
+  .btn:disabled { opacity: 0.4; cursor: default; }
+  .btn.primary { background: var(--gold); color: #1a0f00; border-color: transparent; }
+  .btn.primary:hover { background: #ffd95c; }
+  .btn.danger { color: #ff9dbd; }
+  .btn.danger:hover { background: rgba(255, 79, 139, 0.18); }
+  .btn.icon { padding: 7px 10px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+
+  .drop {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 16px; border: 1.5px dashed rgba(255, 255, 255, 0.25); border-radius: 14px;
+    color: var(--text); cursor: pointer; font-weight: 500; font-size: 0.92rem;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .drop:hover, .drop.over { border-color: var(--gold); background: rgba(255, 204, 51, 0.07); }
+
+  input[type="text"], input[type="password"], input[type="number"], select, textarea {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.3); border: 1px solid var(--line); border-radius: 10px;
+    padding: 10px 12px; color: var(--text); font: 0.9rem "Inter", sans-serif;
+  }
+  select option { background: #1d1638; }
+  textarea { min-height: 200px; resize: vertical; line-height: 1.6; }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: var(--gold); }
+  label.field { display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem; color: var(--muted); }
+  .inline { display: flex; align-items: center; gap: 10px; font-size: 0.88rem; color: var(--muted); }
+  .inline select { flex: 1; }
+  .toggle { display: flex; align-items: center; gap: 10px; font-size: 0.92rem; cursor: pointer; user-select: none; }
+  .toggle input { width: 17px; height: 17px; accent-color: var(--gold); }
+
+  .msg { font-size: 0.85rem; padding: 9px 12px; border-radius: 10px; display: none; }
+  .msg.show { display: block; }
+  .msg.ok { background: rgba(61, 220, 151, 0.12); color: var(--ok); }
+  .msg.err { background: rgba(255, 79, 139, 0.14); color: #ff9dbd; }
+  .msg.info { background: rgba(255, 255, 255, 0.07); color: var(--muted); }
+
+  /* Premios */
+  .prizes { display: flex; flex-direction: column; gap: 8px; }
+  .prize {
+    display: grid; grid-template-columns: auto 1fr 84px auto; gap: 8px; align-items: center;
+    background: rgba(0, 0, 0, 0.22); border-radius: 12px; padding: 10px;
+  }
+  .prizes.random .order { visibility: hidden; }
+  .prize.current { box-shadow: 0 0 0 1px rgba(255, 204, 51, 0.6); }
+  .prize .order { display: flex; flex-direction: column; gap: 2px; }
+  .prize .order button { background: none; border: none; color: var(--muted); cursor: pointer; font-size: 0.75rem; line-height: 1; padding: 2px 4px; }
+  .prize .order button:hover:not(:disabled) { color: var(--text); }
+  .prize .order button:disabled { opacity: 0.25; cursor: default; }
+  .prize .meta { grid-column: 2 / -1; display: flex; align-items: center; gap: 10px; font-size: 0.78rem; color: var(--muted); }
+  .bar { flex: 1; height: 6px; border-radius: 999px; background: rgba(255, 255, 255, 0.08); overflow: hidden; }
+  .bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--gold), var(--pink)); border-radius: 999px; }
+  .tag { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1a0f00; background: var(--gold); padding: 2px 8px; border-radius: 999px; }
+  .tag.done { background: var(--ok); }
+  .add-prize { display: grid; grid-template-columns: 1fr 84px auto; gap: 8px; }
+
+  /* Ganadores */
+  table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+  th { text-align: left; color: var(--muted); font-weight: 600; font-size: 0.76rem; letter-spacing: 0.06em; text-transform: uppercase; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  td { padding: 10px; border-bottom: 1px solid rgba(255, 255, 255, 0.06); vertical-align: middle; word-break: break-word; }
+  td.num { color: var(--gold); font-weight: 700; width: 36px; }
+  td.time { color: var(--muted); white-space: nowrap; font-size: 0.8rem; }
+  td.prz { color: var(--gold); }
+  .table-wrap { max-height: 360px; overflow: auto; }
+  .empty { color: var(--muted); font-size: 0.9rem; text-align: center; padding: 20px 0; }
+
+  .key-row { display: flex; gap: 8px; }
+  .key-row input { flex: 1; }
+  .preview { background: rgba(0, 0, 0, 0.28); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
+  .preview small { color: var(--muted); font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; }
+  #vPreviewText { font-size: 0.95rem; line-height: 1.5; }
+  #vPreviewText b { color: var(--gold); font-weight: 600; }
+  .warn { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; color: #ffcf8a; font-size: 0.84rem; margin-top: 4px; }
+  details summary { cursor: pointer; color: var(--muted); font-size: 0.86rem; }
+  details[open] summary { margin-bottom: 10px; }
+  a { color: var(--gold); }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  @media (max-width: 560px) { .grid2 { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Administración</h1>
+    <p>Los cambios se reflejan al instante en la ruleta.</p>
+  </div>
+  <a class="open-link" href="../index.html" target="_blank" rel="noopener">Abrir ruleta ↗</a>
+</header>
+
+<main>
+  <!-- Participantes -->
+  <section class="card">
+    <h2>👥 Participantes <span class="badge" id="pCount">0</span></h2>
+    <div class="drop" id="pDrop">＋ Cargar archivo de participantes</div>
+    <input type="file" id="pFile" accept=".json,.csv,.txt" hidden />
+    <div class="msg" id="pMsg"></div>
+    <label class="inline" id="fieldWrap" style="display:none">
+      Mostrar en la ruleta
+      <select id="fieldSelect"></select>
+    </label>
+    <label class="inline" id="unitWrap" style="display:none">
+      Unidad organizativa
+      <select id="unitSelect"></select>
+    </label>
+    <label class="field">
+      Un participante por línea
+      <textarea id="pList" spellcheck="false" placeholder="Ana Torres&#10;Luis Pérez&#10;…"></textarea>
+    </label>
+    <label class="toggle">
+      <input type="checkbox" id="removeWinner" />
+      No repetir ganadores (quien gana sale de la ruleta)
+    </label>
+    <div class="row">
+      <button class="btn" id="pSample">Usar lista de ejemplo</button>
+      <button class="btn danger" id="pClear">Vaciar</button>
+    </div>
+    <p class="hint">Acepta listas de nombres, correos o tablas con varias columnas (por ejemplo nombre, correo y área).</p>
+  </section>
+
+  <!-- Premios -->
+  <section class="card">
+    <h2>🎁 Premios <span class="badge" id="przCount">0 / 0</span></h2>
+    <div class="drop" id="zDrop">＋ Cargar archivo de premios</div>
+    <input type="file" id="zFile" accept=".json,.csv,.txt" hidden />
+    <div class="msg" id="zMsg"></div>
+    <label class="inline">
+      Cómo se asignan
+      <select id="prizeMode">
+        <option value="random">Al azar entre todos los regalos</option>
+        <option value="order">En el orden de la lista</option>
+      </select>
+    </label>
+    <div class="prizes" id="prizes"></div>
+    <div class="add-prize">
+      <input type="text" id="newPrizeName" placeholder="Nuevo premio, ej. Canasta navideña" />
+      <input type="number" id="newPrizeQty" min="1" value="1" title="Cantidad" />
+      <button class="btn primary" id="addPrize">Añadir</button>
+    </div>
+    <p class="hint" id="prizeHint"></p>
+  </section>
+
+  <!-- Ganadores -->
+  <section class="card">
+    <h2>🏆 Ganadores <span class="badge" id="wCount">0</span></h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>#</th><th>Ganador</th><th>Premio</th><th>Hora</th><th></th></tr></thead>
+        <tbody id="wBody"></tbody>
+      </table>
+      <div class="empty" id="wEmpty">Aún no hay ganadores</div>
+    </div>
+    <div class="row">
+      <button class="btn" id="exportCsv">Descargar (Excel)</button>
+      <button class="btn" id="exportJson">Descargar (JSON)</button>
+      <button class="btn danger" id="resetRaffle">Reiniciar sorteo</button>
+    </div>
+    <p class="hint">“Anular” libera el premio y devuelve a la persona a la ruleta. “Reiniciar sorteo” hace lo mismo con todos.</p>
+  </section>
+
+  <!-- Voz -->
+  <section class="card">
+    <h2>🎙️ Voz del anuncio <span class="badge" id="vState">Apagada</span></h2>
+    <label class="toggle">
+      <input type="checkbox" id="vEnabled" />
+      Anunciar al ganador con voz
+    </label>
+    <label class="toggle">
+      <input type="checkbox" id="vShort" />
+      Decir solo un nombre y un apellido (ej. “María Pérez”)
+    </label>
+    <label class="field">
+      Clave de Gemini (API key)
+      <div class="key-row">
+        <input type="password" id="vKey" placeholder="Pega aquí tu clave" autocomplete="off" spellcheck="false" />
+        <button class="btn" id="vShow">Ver</button>
+      </div>
+    </label>
+    <p class="hint">Consíguela gratis en <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a>. Se guarda solo en este navegador. Sin clave, se usa la voz del propio navegador.</p>
+    <div class="grid2">
+      <label class="field">
+        Voz
+        <select id="vVoice"></select>
+      </label>
+      <label class="field">
+        Tono
+        <input type="text" id="vStyle" />
+      </label>
+    </div>
+    <label class="field">
+      Frase cuando hay premio
+      <input type="text" id="vTemplate" />
+    </label>
+    <label class="field">
+      Frase cuando no hay premio
+      <input type="text" id="vTemplateNoPrize" />
+    </label>
+    <p class="hint">Usa <b>{nombre}</b>, <b>{unidad}</b> y <b>{premio}</b> donde quieras que se digan. Si alguien no tiene unidad, se omite sola. Lo que va antes de {nombre} suena mientras la ruleta frena, y el nombre suena justo cuando aparece el ganador.</p>
+    <details>
+      <summary>Opciones avanzadas</summary>
+      <label class="field">
+        Modelo de voz de Gemini
+        <input type="text" id="vModel" spellcheck="false" />
+      </label>
+    </details>
+    <div class="row">
+      <button class="btn primary" id="vTest">▶ Probar voz</button>
+    </div>
+    <div class="msg" id="vMsg"></div>
+    <div class="preview" id="vPreview">
+      <small>Así sonará con el primer participante</small>
+      <div id="vPreviewText"></div>
+      <div class="warn" id="vWarn" style="display:none">
+        <span id="vWarnText"></span>
+        <button class="btn" id="vFixUnit">Añadir unidad a la frase</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reinicio total -->
+  <section class="card wide">
+    <h2>⚙️ Empezar de cero</h2>
+    <div class="row">
+      <button class="btn danger" id="factoryReset">Borrar todo (participantes, premios, ganadores y voz)</button>
+    </div>
+  </section>
+</main>
+
+<script src="../shared.js"></script>
+<script src="../xlsx.js"></script>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  let state = Ruleta.load();
+  Ruleta.save(state);
+
+  const commit = (fn) => { state = Ruleta.update(fn); render(); };
+
+  function msg(id, text, type = "ok") {
+    const el = $(id);
+    el.textContent = text;
+    el.className = `msg ${text ? "show " + type : ""}`;
+    if (type === "ok" && text) setTimeout(() => { if (el.textContent === text) el.className = "msg"; }, 4000);
+  }
+
+  // ================== Render ==================
+  function render() {
+    renderParticipants();
+    renderPrizes();
+    renderWinners();
+    renderVoice();
+  }
+
+  function renderParticipants() {
+    $("pCount").textContent = state.entries.length;
+    const ta = $("pList");
+    if (document.activeElement !== ta) ta.value = state.entries.map((e) => e.label).join("\n");
+    $("removeWinner").checked = state.removeWinner;
+
+    const keys = Ruleta.scalarKeys(state.entries.map((e) => e.data).filter(Boolean));
+    const sel = $("fieldSelect");
+    if (keys.length > 1) {
+      $("fieldWrap").style.display = "";
+      const want = keys.join("|");
+      if (sel.dataset.keys !== want) {
+        sel.innerHTML = "";
+        keys.forEach((k) => sel.add(new Option(k.charAt(0).toUpperCase() + k.slice(1).replace(/_/g, " "), k)));
+        sel.dataset.keys = want;
+      }
+      sel.value = keys.includes(state.field) ? state.field : keys[0];
+    } else {
+      $("fieldWrap").style.display = "none";
+    }
+
+    // Columna que se dice en voz alta junto al nombre (y se muestra en la lista de ganadores)
+    const us = $("unitSelect");
+    if (keys.length > 1) {
+      $("unitWrap").style.display = "";
+      const unitKeys = keys.filter((k) => k !== state.field);
+      const want = "u|" + unitKeys.join("|");
+      if (us.dataset.keys !== want) {
+        us.innerHTML = "";
+        us.add(new Option("(no decir unidad)", ""));
+        unitKeys.forEach((k) => us.add(new Option(k.charAt(0).toUpperCase() + k.slice(1).replace(/_/g, " "), k)));
+        us.dataset.keys = want;
+      }
+      us.value = unitKeys.includes(state.unitField) ? state.unitField : "";
+    } else {
+      $("unitWrap").style.display = "none";
+    }
+  }
+
+  function renderPrizes() {
+    const list = $("prizes");
+    const st = Ruleta.prizeStatus(state);
+    const ordered = state.prizeMode === "order";
+    const cur = ordered ? Ruleta.currentPrize(state) : {};
+    $("prizeMode").value = state.prizeMode;
+    list.classList.toggle("random", !ordered);
+    $("prizeHint").textContent = (ordered
+      ? "Se sortean en este orden: cuando un premio se agota, pasa al siguiente."
+      : "En cada giro sale un regalo al azar de todos los que quedan, como sacarlo de una bolsa: lo que tiene más unidades sale más seguido.")
+      + " Nunca se entregan más unidades de las definidas. Si no hay premios, la ruleta solo elige ganador.";
+    const total = st.reduce((a, p) => a + p.qty, 0);
+    const given = st.reduce((a, p) => a + p.given, 0);
+    $("przCount").textContent = `${given} / ${total} entregados`;
+
+    // no reconstruir si el usuario está escribiendo en un premio
+    if (list.contains(document.activeElement) && list.dataset.sig === st.map((p) => p.id).join()) {
+      st.forEach((p) => {
+        const row = list.querySelector(`[data-id="${p.id}"]`);
+        if (row) row.querySelector(".meta").replaceWith(metaFor(p, cur));
+      });
+      return;
+    }
+    list.innerHTML = "";
+    list.dataset.sig = st.map((p) => p.id).join();
+    if (!st.length) {
+      list.innerHTML = '<div class="empty">Sin premios: la ruleta solo elegirá ganador</div>';
+      return;
+    }
+    st.forEach((p, i) => {
+      const row = document.createElement("div");
+      row.className = "prize" + (cur.prize && cur.prize.id === p.id ? " current" : "");
+      row.dataset.id = p.id;
+
+      const order = document.createElement("div"); order.className = "order";
+      const up = document.createElement("button"); up.textContent = "▲"; up.title = "Subir"; up.disabled = i === 0;
+      const down = document.createElement("button"); down.textContent = "▼"; down.title = "Bajar"; down.disabled = i === st.length - 1;
+      up.onclick = () => move(p.id, -1);
+      down.onclick = () => move(p.id, 1);
+      order.append(up, down);
+
+      const name = document.createElement("input");
+      name.type = "text"; name.value = p.name;
+      name.onchange = () => {
+        const v = name.value.trim();
+        if (!v) { name.value = p.name; return; }
+        commit((s) => { const x = s.prizes.find((z) => z.id === p.id); if (x) x.name = v; });
+      };
+
+      const qty = document.createElement("input");
+      qty.type = "number"; qty.min = Math.max(1, p.given); qty.value = p.qty; qty.title = "Cantidad";
+      qty.onchange = () => {
+        let v = parseInt(qty.value, 10) || 1;
+        const min = Math.max(1, Ruleta.deliveredCount(Ruleta.load(), p.id));
+        if (v < min) { v = min; msg("zMsg", `No puede ser menos de ${min}: ya se entregaron ${min}.`, "err"); }
+        commit((s) => { const x = s.prizes.find((z) => z.id === p.id); if (x) x.qty = v; });
+      };
+
+      const del = document.createElement("button");
+      del.className = "btn icon danger"; del.textContent = "✕"; del.title = "Eliminar";
+      del.disabled = p.given > 0;
+      if (p.given > 0) del.title = "Ya fue entregado: anula esos ganadores para poder eliminarlo";
+      del.onclick = () => commit((s) => { s.prizes = s.prizes.filter((z) => z.id !== p.id); });
+
+      row.append(order, name, qty, del, metaFor(p, cur));
+      list.appendChild(row);
+    });
+  }
+
+  function metaFor(p, cur) {
+    const meta = document.createElement("div"); meta.className = "meta";
+    const bar = document.createElement("div"); bar.className = "bar";
+    const fill = document.createElement("i"); fill.style.width = `${p.qty ? (p.given / p.qty) * 100 : 0}%`;
+    bar.appendChild(fill);
+    const txt = document.createElement("span"); txt.textContent = `${p.given} de ${p.qty} entregados`;
+    meta.append(bar, txt);
+    if (p.remaining === 0) {
+      const t = document.createElement("span"); t.className = "tag done"; t.textContent = "Agotado"; meta.appendChild(t);
+    } else if (cur.prize && cur.prize.id === p.id) {
+      const t = document.createElement("span"); t.className = "tag"; t.textContent = "En juego"; meta.appendChild(t);
+    }
+    return meta;
+  }
+
+  $("prizeMode").onchange = () => commit((s) => { s.prizeMode = $("prizeMode").value; });
+
+  function move(id, dir) {
+    commit((s) => {
+      const i = s.prizes.findIndex((p) => p.id === id);
+      const j = i + dir;
+      if (i < 0 || j < 0 || j >= s.prizes.length) return;
+      [s.prizes[i], s.prizes[j]] = [s.prizes[j], s.prizes[i]];
+    });
+  }
+
+  function renderWinners() {
+    const body = $("wBody");
+    body.innerHTML = "";
+    $("wCount").textContent = state.winners.length;
+    $("wEmpty").style.display = state.winners.length ? "none" : "";
+    state.winners.forEach((w, i) => {
+      const tr = document.createElement("tr");
+      const cells = [
+        [String(i + 1), "num"],
+        [w.label, ""],
+        [w.prizeName || "—", "prz"],
+        [new Date(w.at).toLocaleTimeString("es", { hour: "2-digit", minute: "2-digit" }), "time"],
+      ];
+      cells.forEach(([t, c]) => { const td = document.createElement("td"); td.textContent = t; if (c) td.className = c; tr.appendChild(td); });
+      const td = document.createElement("td");
+      const b = document.createElement("button");
+      b.className = "btn icon danger"; b.textContent = "Anular";
+      b.onclick = () => {
+        if (!confirm(`¿Anular el resultado de "${w.label}"? El premio vuelve a quedar disponible.`)) return;
+        commit((s) => {
+          s.winners = s.winners.filter((x) => x.id !== w.id);
+          returnToWheel(s, [w]);
+        });
+      };
+      td.appendChild(b);
+      tr.appendChild(td);
+      body.appendChild(tr);
+    });
+  }
+
+  // Devuelve a la ruleta a quienes ya no estén en ella
+  function returnToWheel(s, list) {
+    for (const w of list) {
+      if (!s.entries.some((e) => e.id === w.entryId)) {
+        s.entries.push({ id: w.entryId || Ruleta.uid(), label: w.label, data: w.data || null });
+      }
+    }
+  }
+
+  // Vista previa de lo que dirá la voz (usa lo que está escrito en pantalla, aunque no se haya guardado)
+  function updatePreview() {
+    const v = {
+      ...state.voice,
+      template: $("vTemplate").value || Ruleta.DEFAULT_VOICE.template,
+      templateNoPrize: $("vTemplateNoPrize").value || Ruleta.DEFAULT_VOICE.templateNoPrize,
+    };
+    const e = state.entries[0];
+    const full = e ? Ruleta.speakableName(e) : "María José Pérez Gómez";
+    const name = $("vShort").checked ? Ruleta.shortName(full) : full;
+    const unit = e ? Ruleta.unitOf(e, state.unitField) : "Informática";
+    const prize = state.prizes[0] ? state.prizes[0].name : "";
+    const parts = Ruleta.splitAnnouncement(v, name, prize, unit);
+    const box = $("vPreviewText");
+    box.textContent = "";
+    if (parts.intro) box.append(parts.intro + " ");
+    const b = document.createElement("b"); b.textContent = parts.outro; box.append(b);
+
+    const tpl = prize ? v.template : v.templateNoPrize;
+    let warn = "";
+    if (!/\{unidad\}/i.test(v.template) || !/\{unidad\}/i.test(v.templateNoPrize)) warn = "Tu frase no incluye {unidad}, por eso no se dice la unidad.";
+    else if (!state.unitField) warn = "No hay columna de unidad elegida en Participantes.";
+    else if (!unit) warn = "Este participante no tiene unidad en el archivo.";
+    $("vWarn").style.display = warn ? "" : "none";
+    $("vWarnText").textContent = "⚠ " + warn;
+    $("vFixUnit").style.display = /\{unidad\}/i.test(v.template) && /\{unidad\}/i.test(v.templateNoPrize) ? "none" : "";
+  }
+
+  function renderVoice() {
+    const v = state.voice;
+    const sel = $("vVoice");
+    if (!sel.options.length) {
+      sel.add(new Option("🎲 Aleatoria (una distinta en cada anuncio)", "random"));
+      Ruleta.VOICES.forEach((n) => sel.add(new Option(n, n)));
+    }
+    const set = (id, val) => { if (document.activeElement !== $(id)) $(id).value = val; };
+    $("vEnabled").checked = v.enabled;
+    $("vShort").checked = v.shortName !== false;
+    set("vKey", v.apiKey);
+    sel.value = v.voice;
+    set("vStyle", v.style);
+    set("vTemplate", v.template);
+    set("vTemplateNoPrize", v.templateNoPrize);
+    set("vModel", v.model);
+    const badge = $("vState");
+    badge.textContent = !v.enabled ? "Apagada" : v.apiKey ? "Gemini" : "Voz del navegador";
+    updatePreview();
+  }
+
+  // ================== Participantes ==================
+  function setupDrop(dropId, fileId, handler) {
+    const drop = $(dropId), input = $(fileId);
+    drop.onclick = () => input.click();
+    input.onchange = () => { if (input.files[0]) handler(input.files[0]); input.value = ""; };
+    drop.addEventListener("dragover", (e) => { e.preventDefault(); drop.classList.add("over"); });
+    drop.addEventListener("dragleave", () => drop.classList.remove("over"));
+    drop.addEventListener("drop", (e) => {
+      e.preventDefault(); drop.classList.remove("over");
+      if (e.dataTransfer.files[0]) handler(e.dataTransfer.files[0]);
+    });
+  }
+  ["dragover", "drop"].forEach((ev) => addEventListener(ev, (e) => e.preventDefault()));
+
+  setupDrop("pDrop", "pFile", async (file) => {
+    try {
+      const arr = await Ruleta.readFile(file);
+      if (!arr || !arr.length) return msg("pMsg", "No pudimos leer esa lista. Revisa el archivo.", "err");
+      const keys = Ruleta.scalarKeys(arr);
+      const field = keys.length ? Ruleta.guessField(keys) : state.field;
+      const entries = Ruleta.toEntries(arr, field);
+      if (!entries.length) return msg("pMsg", "El archivo no tiene participantes.", "err");
+      const unitField = Ruleta.guessUnitField(keys);
+      commit((s) => { s.entries = entries; s.field = field; s.unitField = unitField; });
+      msg("pMsg", `✓ ${entries.length} participantes cargados desde "${file.name}".`);
+    } catch (e) {
+      msg("pMsg", e.message, "err");
+    }
+  });
+
+  $("unitSelect").onchange = () => commit((s) => { s.unitField = $("unitSelect").value; });
+
+  $("fieldSelect").onchange = () => {
+    const f = $("fieldSelect").value;
+    commit((s) => { s.field = f; s.entries.forEach((e) => (e.label = Ruleta.labelFor(e, f))); });
+  };
+
+  let typing;
+  $("pList").addEventListener("input", () => {
+    clearTimeout(typing);
+    typing = setTimeout(() => {
+      const lines = $("pList").value.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+      commit((s) => {
+        const pool = new Map();
+        s.entries.forEach((e) => { if (!pool.has(e.label)) pool.set(e.label, []); pool.get(e.label).push(e); });
+        s.entries = lines.map((l) => {
+          const found = pool.get(l) && pool.get(l).shift();
+          return found || { id: Ruleta.uid(), label: l, data: null };
+        });
+      });
+    }, 400);
+  });
+
+  $("removeWinner").onchange = () => commit((s) => { s.removeWinner = $("removeWinner").checked; });
+
+  $("pSample").onclick = () => {
+    if (state.entries.length && !confirm("¿Reemplazar la lista actual por la de ejemplo?")) return;
+    commit((s) => {
+      s.entries = Ruleta.DEFAULT_PARTICIPANTS.map((d) => ({ id: Ruleta.uid(), label: d.nombre, data: d }));
+      s.field = "nombre";
+      s.unitField = "area";
+    });
+  };
+  $("pClear").onclick = () => {
+    if (state.entries.length && !confirm("¿Vaciar todos los participantes?")) return;
+    commit((s) => { s.entries = []; });
+  };
+
+  // ================== Premios ==================
+  setupDrop("zDrop", "zFile", async (file) => {
+    try {
+      const arr = await Ruleta.readFile(file);
+      const prizes = arr ? Ruleta.toPrizes(arr) : [];
+      if (!prizes.length) return msg("zMsg", "No pudimos leer premios en ese archivo.", "err");
+      const anyGiven = state.winners.some((w) => w.prizeId);
+      if (!anyGiven) {
+        if (state.prizes.length && !confirm("¿Reemplazar los premios actuales por los del archivo?")) return;
+        commit((s) => { s.prizes = prizes; });
+      } else {
+        // ya hay entregas: se combinan sin perder lo entregado
+        commit((s) => {
+          for (const p of prizes) {
+            const ex = s.prizes.find((x) => x.name.toLowerCase() === p.name.toLowerCase());
+            if (ex) ex.qty = Math.max(p.qty, Ruleta.deliveredCount(s, ex.id));
+            else s.prizes.push(p);
+          }
+        });
+      }
+      const units = prizes.reduce((a, p) => a + p.qty, 0);
+      msg("zMsg", `✓ ${prizes.length} premio(s), ${units} unidades en total.`);
+    } catch (e) {
+      msg("zMsg", e.message, "err");
+    }
+  });
+
+  function addPrize() {
+    const name = $("newPrizeName").value.trim();
+    const qty = Math.max(1, parseInt($("newPrizeQty").value, 10) || 1);
+    if (!name) { $("newPrizeName").focus(); return; }
+    commit((s) => {
+      const ex = s.prizes.find((x) => x.name.toLowerCase() === name.toLowerCase());
+      if (ex) ex.qty += qty;
+      else s.prizes.push({ id: Ruleta.uid(), name, qty });
+    });
+    $("newPrizeName").value = "";
+    $("newPrizeQty").value = 1;
+    $("newPrizeName").focus();
+  }
+  $("addPrize").onclick = addPrize;
+  $("newPrizeName").addEventListener("keydown", (e) => { if (e.key === "Enter") addPrize(); });
+  $("newPrizeQty").addEventListener("keydown", (e) => { if (e.key === "Enter") addPrize(); });
+
+  // ================== Ganadores ==================
+  function download(name, content, type) {
+    const blob = new Blob([content], { type });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+  const stamp = () => new Date().toISOString().slice(0, 10);
+
+  $("exportCsv").onclick = () => {
+    if (!state.winners.length) return;
+    const nice = (k) => k.charAt(0).toUpperCase() + k.slice(1).replace(/_/g, " ");
+    // columnas extra del archivo de participantes (sin repetir el nombre ni la unidad)
+    const extraKeys = Ruleta.scalarKeys(state.winners.map((w) => w.data).filter(Boolean))
+      .filter((k) => k !== state.field && k !== state.unitField);
+    const head = ["#", "Ganador", "Unidad organizativa", "Premio", "Fecha", "Hora", ...extraKeys.map(nice)];
+    const rows = state.winners.map((w, i) => {
+      const d = new Date(w.at);
+      return [i + 1, w.label, Ruleta.unitOf(w, state.unitField), w.prizeName || "",
+        d.toLocaleDateString("es"), d.toLocaleTimeString("es", { hour: "2-digit", minute: "2-digit" }),
+        ...extraKeys.map((k) => (w.data && w.data[k] != null ? String(w.data[k]) : ""))];
+    });
+    const summary = [["Premio", "Cantidad", "Entregados", "Restantes"],
+      ...Ruleta.prizeStatus(state).map((p) => [p.name, p.qty, p.given, p.remaining])];
+    const blob = XLSX.build([
+      { name: "Ganadores", rows: [head, ...rows], widths: [6, 38, 40, 30, 12, 9, ...extraKeys.map(() => 34)] },
+      { name: "Resumen de premios", rows: summary, widths: [36, 12, 12, 12] },
+    ]);
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `ganadores-${stamp()}.xlsx`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+  $("exportJson").onclick = () => {
+    if (!state.winners.length) return;
+    const out = state.winners.map((w, i) => ({ n: i + 1, ganador: w.label, premio: w.prizeName, fecha: w.at, datos: w.data }));
+    download(`ganadores-${stamp()}.json`, JSON.stringify(out, null, 2), "application/json");
+  };
+  $("resetRaffle").onclick = () => {
+    if (!state.winners.length) return;
+    if (!confirm("¿Reiniciar el sorteo? Se borran los ganadores, los premios vuelven a estar disponibles y todos regresan a la ruleta.")) return;
+    commit((s) => { returnToWheel(s, s.winners); s.winners = []; });
+  };
+
+  // ================== Voz ==================
+  const saveVoice = (patch) => commit((s) => { s.voice = { ...s.voice, ...patch }; });
+  let vTimer;
+  const debounced = (patchFn) => () => { clearTimeout(vTimer); vTimer = setTimeout(() => saveVoice(patchFn()), 350); };
+
+  $("vEnabled").onchange = () => saveVoice({ enabled: $("vEnabled").checked });
+  $("vShort").onchange = () => saveVoice({ shortName: $("vShort").checked });
+  $("vKey").addEventListener("input", debounced(() => ({ apiKey: $("vKey").value.trim() })));
+  $("vVoice").onchange = () => saveVoice({ voice: $("vVoice").value });
+  $("vStyle").addEventListener("input", debounced(() => ({ style: $("vStyle").value })));
+  $("vTemplate").addEventListener("input", debounced(() => ({ template: $("vTemplate").value || Ruleta.DEFAULT_VOICE.template })));
+  ["vTemplate", "vTemplateNoPrize"].forEach((id) => $(id).addEventListener("input", updatePreview));
+  $("vFixUnit").onclick = () => {
+    $("vTemplate").value = Ruleta.addUnitToTemplate($("vTemplate").value || Ruleta.DEFAULT_VOICE.template);
+    $("vTemplateNoPrize").value = Ruleta.addUnitToTemplate($("vTemplateNoPrize").value || Ruleta.DEFAULT_VOICE.templateNoPrize);
+    saveVoice({ template: $("vTemplate").value, templateNoPrize: $("vTemplateNoPrize").value });
+  };
+  $("vTemplateNoPrize").addEventListener("input", debounced(() => ({ templateNoPrize: $("vTemplateNoPrize").value || Ruleta.DEFAULT_VOICE.templateNoPrize })));
+  $("vModel").addEventListener("input", debounced(() => ({ model: $("vModel").value.trim() || Ruleta.DEFAULT_VOICE.model })));
+  $("vShow").onclick = () => {
+    const k = $("vKey");
+    k.type = k.type === "password" ? "text" : "password";
+    $("vShow").textContent = k.type === "password" ? "Ver" : "Ocultar";
+  };
+
+  let testCtx = null;
+  $("vTest").onclick = async () => {
+    clearTimeout(vTimer);
+    const v = {
+      ...state.voice,
+      apiKey: $("vKey").value.trim(),
+      voice: $("vVoice").value,
+      style: $("vStyle").value,
+      template: $("vTemplate").value || Ruleta.DEFAULT_VOICE.template,
+      templateNoPrize: $("vTemplateNoPrize").value || Ruleta.DEFAULT_VOICE.templateNoPrize,
+      model: $("vModel").value.trim() || Ruleta.DEFAULT_VOICE.model,
+    };
+    saveVoice(v);
+    const samplePrize = Ruleta.drawPrize(state) || state.prizes[0] || null;
+    const fullName = state.entries[0] ? Ruleta.speakableName(state.entries[0]) : "María José Pérez Gómez";
+    const sampleName = $("vShort").checked ? Ruleta.shortName(fullName) : fullName;
+    const sampleUnit = state.entries[0] ? Ruleta.unitOf(state.entries[0], state.unitField) : "Informática";
+    const parts = Ruleta.splitAnnouncement(v, sampleName, samplePrize ? samplePrize.name : "", sampleUnit);
+    if (!v.apiKey) {
+      msg("vMsg", "Sin clave de Gemini: estás escuchando la voz del navegador.", "info");
+      Ruleta.browserSpeak(parts.full);
+      return;
+    }
+    if (!testCtx) testCtx = new (window.AudioContext || window.webkitAudioContext)();
+    if (testCtx.state === "suspended") await testCtx.resume();
+    $("vTest").disabled = true;
+    msg("vMsg", "Generando la voz con Gemini…", "info");
+    const t0 = performance.now();
+    try {
+      // Se generan las dos partes a la vez, igual que en el sorteo
+      const testVoice = Ruleta.pickVoice(v.voice);
+      const vv = { ...v, voice: testVoice };
+      const gen = async (t) => {
+        if (!t) return null;
+        const bytes = await Ruleta.geminiTTS(t, vv);
+        return { buf: await Ruleta.bytesToBuffer(bytes, testCtx), secs: (performance.now() - t0) / 1000 };
+      };
+      const [intro, outro] = await Promise.all([gen(parts.intro), gen(parts.outro)]);
+      // Se reproduce con el mismo ritmo de la ruleta: intro, pausa de suspenso y el nombre
+      let at = testCtx.currentTime + 0.05;
+      const play = (clip) => {
+        const src = testCtx.createBufferSource(), g = testCtx.createGain();
+        g.gain.value = 1.4; src.buffer = clip.buf; src.connect(g).connect(testCtx.destination); src.start(at);
+        at += clip.buf.duration;
+      };
+      if (intro) { play(intro); at += 0.37; }
+      if (outro) play(outro);
+      const parts2 = [intro && `frase inicial ${intro.secs.toFixed(1)} s`, outro && `nombre ${outro.secs.toFixed(1)} s`].filter(Boolean).join(" · ");
+      msg("vMsg", `✓ Funciona con la voz ${testVoice}. Tiempo de generación: ${parts2}.`, "ok");
+    } catch (e) {
+      msg("vMsg", "✗ " + e.message, "err");
+    } finally {
+      $("vTest").disabled = false;
+    }
+  };
+
+  // ================== Reinicio total ==================
+  $("factoryReset").onclick = () => {
+    if (!confirm("¿Borrar TODO? Se pierden participantes, premios, ganadores y la configuración de voz.")) return;
+    Ruleta.reset();
+    state = Ruleta.load();
+    state.entries = [];
+    state.prizes = [];
+    Ruleta.save(state);
+    render();
+  };
+
+  // Cambios desde la ruleta (otra pestaña)
+  Ruleta.onChange((s) => { state = s; render(); });
+
+  render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,4502 @@
+[
+  {
+    "nombre": "Daniela Domínguez Vargas",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "daniela.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Rosa Jorge Cortés Romero",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "rosa.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Óscar Cruz Mendoza",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "oscar.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Héctor Vázquez Castillo",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "hector.vazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Isabella Fernanda García Soto",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "isabella.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Beatriz Claudia Hernández Sánchez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "beatriz.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Isabella Óscar González Romero",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "isabella.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Carlos Fernando Jiménez Velázquez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "carlos.jimenez@ejemplo.com"
+  },
+  {
+    "nombre": "Ximena Ruiz Rojas",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "ximena.ruiz@ejemplo.com"
+  },
+  {
+    "nombre": "Francisco Herrera Gutiérrez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "francisco.herrera@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Regina Pérez Chávez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "tomas.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Flores Sánchez",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "veronica.flores@ejemplo.com"
+  },
+  {
+    "nombre": "Óscar Moreno Cortés",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "oscar.moreno@ejemplo.com"
+  },
+  {
+    "nombre": "María Mónica Ramos Soto",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "maria.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Velázquez Velázquez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "ana.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Andrés Díaz Aguilar",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "andres.diaz@ejemplo.com"
+  },
+  {
+    "nombre": "Renata Luis Morales Torres",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "renata.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Roberto Javier Salazar Cortés",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "roberto.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Gabriela García Pérez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "gabriela.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Vargas Gutiérrez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "lucia.vargas@ejemplo.com"
+  },
+  {
+    "nombre": "Hugo Chávez Juárez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "hugo.chavez@ejemplo.com"
+  },
+  {
+    "nombre": "Camila Velázquez Mendoza",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "camila.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Ximena Torres Moreno",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "ximena.torres@ejemplo.com"
+  },
+  {
+    "nombre": "Jorge González Soto",
+    "unidad organizativa": "Logística",
+    "correo electronico": "jorge.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Fernando Roberto Herrera Ramos",
+    "unidad organizativa": "Informática",
+    "correo electronico": "fernando.herrera@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Cruz Flores",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "veronica.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Renata Mendoza Ramos",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "renata.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Óscar Carolina Ríos Mendoza",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "oscar.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Mónica Vázquez Aguilar",
+    "unidad organizativa": "Informática",
+    "correo electronico": "veronica.vazquez@ejemplo.com"
+  },
+  {
+    "nombre": "María Hernández Morales",
+    "unidad organizativa": "Administración",
+    "correo electronico": "maria.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Renata Herrera Guzmán",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "renata.herrera@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena Ruiz Guzmán",
+    "unidad organizativa": "Informática",
+    "correo electronico": "jimena.ruiz@ejemplo.com"
+  },
+  {
+    "nombre": "Eduardo Vázquez Díaz",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "eduardo.vazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Diana Soto Juárez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "diana.soto@ejemplo.com"
+  },
+  {
+    "nombre": "Laura Domínguez Torres",
+    "unidad organizativa": "Administración",
+    "correo electronico": "laura.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Mariana Iván Calderón Flores",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "mariana.calderon@ejemplo.com"
+  },
+  {
+    "nombre": "Emilio Medina Velázquez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "emilio.medina@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Cortés Rojas",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "arturo.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Laura Pérez Díaz",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "laura.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Miguel Rodríguez Cortés",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "miguel.rodriguez@ejemplo.com"
+  },
+  {
+    "nombre": "Isabella Herrera Cruz",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "isabella.herrera@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Díaz Gutiérrez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "tomas.diaz@ejemplo.com"
+  },
+  {
+    "nombre": "Luis Velázquez Díaz",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "luis.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Carolina Martínez Calderón",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "carolina.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Gerardo Sebastián Chávez Herrera",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "gerardo.chavez@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Adriana Martínez Velázquez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "ana.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Ricardo García García",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "monica.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Patricia Cruz García",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "patricia.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena Hernández Martínez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "jimena.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Isabella Cortés Juárez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "isabella.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Isabella Mendoza Álvarez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "isabella.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Elena Sánchez Vargas",
+    "unidad organizativa": "Logística",
+    "correo electronico": "elena.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Rosa Reyes Moreno",
+    "unidad organizativa": "Logística",
+    "correo electronico": "rosa.reyes@ejemplo.com"
+  },
+  {
+    "nombre": "Santiago Lucía Díaz Aguilar",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "santiago.diaz@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Hernández Cruz",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "lucia.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "María Rojas Juárez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "maria.rojas@ejemplo.com"
+  },
+  {
+    "nombre": "Ricardo Andrés Velázquez Morales",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "ricardo.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Manuel López Chávez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "lucia.lopez@ejemplo.com"
+  },
+  {
+    "nombre": "Diana Martínez Aguilar",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "diana.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Rodrigo Romero Ríos",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "rodrigo.romero@ejemplo.com"
+  },
+  {
+    "nombre": "Patricia Álvarez Ruiz",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "patricia.alvarez@ejemplo.com"
+  },
+  {
+    "nombre": "Elena Martínez Herrera",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "elena.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "José Eduardo Mendoza Gutiérrez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "jose.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Roberto Guzmán Mendoza",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "roberto.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Regina Gutiérrez Mendoza",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "regina.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Ximena Morales Gómez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "ximena.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Guzmán Herrera",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "manuel.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Andrea Guzmán Sánchez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "andrea.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Velázquez Cruz",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "ana.velazquez2@ejemplo.com"
+  },
+  {
+    "nombre": "Ricardo Medina Calderón",
+    "unidad organizativa": "Informática",
+    "correo electronico": "ricardo.medina@ejemplo.com"
+  },
+  {
+    "nombre": "Paola Domínguez Delgado",
+    "unidad organizativa": "Informática",
+    "correo electronico": "paola.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Silvia Juárez Aguilar",
+    "unidad organizativa": "Administración",
+    "correo electronico": "silvia.juarez@ejemplo.com"
+  },
+  {
+    "nombre": "Juan García Salazar",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "juan.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Martínez Rodríguez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "fernanda.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Carolina Chávez Romero",
+    "unidad organizativa": "Informática",
+    "correo electronico": "carolina.chavez@ejemplo.com"
+  },
+  {
+    "nombre": "Mateo Herrera García",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "mateo.herrera@ejemplo.com"
+  },
+  {
+    "nombre": "Carlos Velázquez Ortiz",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "carlos.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Eduardo Ramos Calderón",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "lucia.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "Elena Sofía Álvarez Herrera",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "elena.alvarez@ejemplo.com"
+  },
+  {
+    "nombre": "Andrés García Cruz",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "andres.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Mateo Rivera Rivera",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "mateo.rivera@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Vázquez Salazar",
+    "unidad organizativa": "Logística",
+    "correo electronico": "ana.vazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Sebastián Miguel Hernández Rodríguez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "sebastian.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Pedro Ximena López Pérez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "pedro.lopez@ejemplo.com"
+  },
+  {
+    "nombre": "Rosa Romero Salazar",
+    "unidad organizativa": "Informática",
+    "correo electronico": "rosa.romero@ejemplo.com"
+  },
+  {
+    "nombre": "Ximena Gutiérrez Medina",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "ximena.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Daniela Vargas Mendoza",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "daniela.vargas@ejemplo.com"
+  },
+  {
+    "nombre": "Regina González Hernández",
+    "unidad organizativa": "Logística",
+    "correo electronico": "regina.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Carlos Manuel Aguilar Velázquez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "carlos.aguilar@ejemplo.com"
+  },
+  {
+    "nombre": "Valentina Cortés Vázquez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "valentina.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Héctor Ximena Flores Delgado",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "hector.flores@ejemplo.com"
+  },
+  {
+    "nombre": "Rodrigo Ricardo Cortés Morales",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "rodrigo.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Elena López Delgado",
+    "unidad organizativa": "Logística",
+    "correo electronico": "elena.lopez@ejemplo.com"
+  },
+  {
+    "nombre": "Camila Jiménez Mendoza",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "camila.jimenez@ejemplo.com"
+  },
+  {
+    "nombre": "María Castro Cortés",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "maria.castro@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Castro García",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "veronica.castro@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Rojas Aguilar",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "manuel.rojas@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Pérez Castro",
+    "unidad organizativa": "Administración",
+    "correo electronico": "lucia.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Héctor Mariana Rivera Rojas",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "hector.rivera@ejemplo.com"
+  },
+  {
+    "nombre": "Gabriela Medina Ramos",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "gabriela.medina@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Ramos Gutiérrez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "monica.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "Laura Gabriela Delgado Ríos",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "laura.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Patricia María Velázquez Medina",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "patricia.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Francisco Vázquez Rojas",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "ana.vazquez2@ejemplo.com"
+  },
+  {
+    "nombre": "Isabella Delgado Cruz",
+    "unidad organizativa": "Logística",
+    "correo electronico": "isabella.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Andrea Gutiérrez Rodríguez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "andrea.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Ramos Reyes",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "ana.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "María Patricia Pérez Vargas",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "maria.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Rodrigo Salazar Salazar",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "rodrigo.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena Pérez Chávez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "jimena.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Isabella Pérez Flores",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "isabella.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Emilio Castillo Velázquez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "tomas.castillo@ejemplo.com"
+  },
+  {
+    "nombre": "Iván Velázquez Calderón",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "ivan.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Luis Cortés Jiménez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "luis.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Sofía Romero Díaz",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "sofia.romero@ejemplo.com"
+  },
+  {
+    "nombre": "Mateo Cortés Herrera",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "mateo.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Hugo Ortiz Hernández",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "hugo.ortiz@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Miguel Flores Gómez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "tomas.flores@ejemplo.com"
+  },
+  {
+    "nombre": "Sebastián Adriana Cortés Vázquez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "sebastian.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Andrés Ramírez Velázquez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "andres.ramirez@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Sánchez Ruiz",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "lucia.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Hernández Martínez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "ana.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Mateo Verónica Cruz Navarro",
+    "unidad organizativa": "Informática",
+    "correo electronico": "mateo.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Mateo Guzmán López",
+    "unidad organizativa": "Administración",
+    "correo electronico": "mateo.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Santiago Daniela Ortiz Gutiérrez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "santiago.ortiz@ejemplo.com"
+  },
+  {
+    "nombre": "Elena Chávez Velázquez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "elena.chavez@ejemplo.com"
+  },
+  {
+    "nombre": "Raúl Romero Cruz",
+    "unidad organizativa": "Logística",
+    "correo electronico": "raul.romero@ejemplo.com"
+  },
+  {
+    "nombre": "Hugo Mónica Cruz Navarro",
+    "unidad organizativa": "Administración",
+    "correo electronico": "hugo.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Iván Martínez Jiménez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "ivan.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Diana González Velázquez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "diana.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Andrés Pérez Ramos",
+    "unidad organizativa": "Informática",
+    "correo electronico": "tomas.perez2@ejemplo.com"
+  },
+  {
+    "nombre": "Beatriz Torres Navarro",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "beatriz.torres@ejemplo.com"
+  },
+  {
+    "nombre": "Ximena Morales Morales",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "ximena.morales2@ejemplo.com"
+  },
+  {
+    "nombre": "Héctor Mendoza Moreno",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "hector.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Mariana Beatriz García Cruz",
+    "unidad organizativa": "Administración",
+    "correo electronico": "mariana.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Elena Mendoza Álvarez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "elena.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Jorge Sánchez González",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "jorge.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Ortiz Ríos",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "tomas.ortiz@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Díaz Torres",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "manuel.diaz@ejemplo.com"
+  },
+  {
+    "nombre": "Renata Emilio Chávez Pérez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "renata.chavez@ejemplo.com"
+  },
+  {
+    "nombre": "Daniela Rojas Reyes",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "daniela.rojas@ejemplo.com"
+  },
+  {
+    "nombre": "Valentina Medina Flores",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "valentina.medina@ejemplo.com"
+  },
+  {
+    "nombre": "Mariana Vargas Medina",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "mariana.vargas@ejemplo.com"
+  },
+  {
+    "nombre": "Andrea Natalia Martínez Navarro",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "andrea.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Luis Álvarez Guzmán",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "luis.alvarez@ejemplo.com"
+  },
+  {
+    "nombre": "Óscar Cruz Medina",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "oscar.cruz2@ejemplo.com"
+  },
+  {
+    "nombre": "Andrea García Delgado",
+    "unidad organizativa": "Administración",
+    "correo electronico": "andrea.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Diego Soto Reyes",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "diego.soto@ejemplo.com"
+  },
+  {
+    "nombre": "Juan Álvarez Chávez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "juan.alvarez@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Ramos Mendoza",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "arturo.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Morales Mendoza",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "lucia.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Silvia Rosa Mendoza Chávez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "silvia.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Gerardo Juárez Aguilar",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "gerardo.juarez@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Díaz Herrera",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "veronica.diaz@ejemplo.com"
+  },
+  {
+    "nombre": "Eduardo Adriana Ramos Salazar",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "eduardo.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "Diana Álvarez Ortiz",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "diana.alvarez@ejemplo.com"
+  },
+  {
+    "nombre": "Isabella Díaz Mendoza",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "isabella.diaz@ejemplo.com"
+  },
+  {
+    "nombre": "Sofía Hernández Ortiz",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "sofia.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Paola López Romero",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "paola.lopez@ejemplo.com"
+  },
+  {
+    "nombre": "Ximena Torres Romero",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "ximena.torres2@ejemplo.com"
+  },
+  {
+    "nombre": "María Ricardo Chávez Morales",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "maria.chavez@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Manuel González Sánchez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "ana.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Pedro Tomás Flores Díaz",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "pedro.flores@ejemplo.com"
+  },
+  {
+    "nombre": "Valentina Héctor Mendoza Álvarez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "valentina.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Diego Guzmán Domínguez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "diego.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Ricardo Chávez Jiménez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "ricardo.chavez@ejemplo.com"
+  },
+  {
+    "nombre": "Iván Tomás Vargas Romero",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "ivan.vargas@ejemplo.com"
+  },
+  {
+    "nombre": "Emilio González Gutiérrez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "emilio.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Gabriela Delgado Díaz",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "gabriela.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Francisco Hugo Hernández Moreno",
+    "unidad organizativa": "Administración",
+    "correo electronico": "francisco.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Beatriz Gutiérrez Domínguez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "beatriz.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Raúl Vázquez Vargas",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "raul.vazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Diego Soto Domínguez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "diego.soto2@ejemplo.com"
+  },
+  {
+    "nombre": "Mateo Gerardo Mendoza Martínez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "mateo.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Sofía Morales Delgado",
+    "unidad organizativa": "Logística",
+    "correo electronico": "sofia.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Daniela Francisco Moreno Velázquez",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "daniela.moreno@ejemplo.com"
+  },
+  {
+    "nombre": "Ricardo Andrés Domínguez Rivera",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "ricardo.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Delgado Castro",
+    "unidad organizativa": "Informática",
+    "correo electronico": "adriana.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Domínguez Jiménez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "manuel.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Rosa Salazar Salazar",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "rosa.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Claudia Roberto Hernández Morales",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "claudia.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia García Aguilar",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "natalia.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Alejandro Ríos Domínguez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "alejandro.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena López Velázquez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "jimena.lopez@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Rodrigo Ramos Rivera",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "manuel.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "Gabriela Hernández Delgado",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "gabriela.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Patricia Soto Juárez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "patricia.soto@ejemplo.com"
+  },
+  {
+    "nombre": "Sebastián Paola Martínez Gómez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "sebastian.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Fernanda Vargas Medina",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "lucia.vargas2@ejemplo.com"
+  },
+  {
+    "nombre": "Regina Herrera Flores",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "regina.herrera@ejemplo.com"
+  },
+  {
+    "nombre": "Eduardo Herrera Ramírez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "eduardo.herrera@ejemplo.com"
+  },
+  {
+    "nombre": "Andrea Ríos Pérez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "andrea.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Elena Óscar Moreno Moreno",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "elena.moreno@ejemplo.com"
+  },
+  {
+    "nombre": "Claudia Rojas Guzmán",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "claudia.rojas@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Salazar Velázquez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "arturo.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Jorge López Vázquez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "jorge.lopez@ejemplo.com"
+  },
+  {
+    "nombre": "Sebastián Álvarez Delgado",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "sebastian.alvarez@ejemplo.com"
+  },
+  {
+    "nombre": "Alejandro Hernández Gómez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "alejandro.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Juan Santiago Álvarez Domínguez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "juan.alvarez2@ejemplo.com"
+  },
+  {
+    "nombre": "Paola Mónica Mendoza Delgado",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "paola.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Juan Mendoza Reyes",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "juan.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Ricardo Adriana Morales Torres",
+    "unidad organizativa": "Logística",
+    "correo electronico": "ricardo.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia Luis Morales Ríos",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "natalia.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Emilio Vargas Domínguez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "emilio.vargas@ejemplo.com"
+  },
+  {
+    "nombre": "Andrés Silvia Hernández Rojas",
+    "unidad organizativa": "Logística",
+    "correo electronico": "andres.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Mateo Rodríguez Juárez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "mateo.rodriguez@ejemplo.com"
+  },
+  {
+    "nombre": "Elena García Guzmán",
+    "unidad organizativa": "Informática",
+    "correo electronico": "elena.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Hugo Arturo Jiménez Medina",
+    "unidad organizativa": "Informática",
+    "correo electronico": "hugo.jimenez@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Mariana González Martínez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "manuel.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Elena Claudia Velázquez Juárez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "elena.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Carolina Domínguez Juárez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "carolina.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Renata Verónica Salazar Álvarez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "renata.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Laura Gómez Moreno",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "adriana.gomez@ejemplo.com"
+  },
+  {
+    "nombre": "Camila Sánchez Velázquez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "camila.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Mateo Ríos Velázquez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "mateo.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Isabella Gabriela Castro García",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "isabella.castro@ejemplo.com"
+  },
+  {
+    "nombre": "Iván Ríos Vázquez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "ivan.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Roberto Rodríguez Ríos",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "roberto.rodriguez@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Gómez Salazar",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "ana.gomez@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Aguilar Cortés",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "arturo.aguilar@ejemplo.com"
+  },
+  {
+    "nombre": "Ricardo Castillo Jiménez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "ricardo.castillo@ejemplo.com"
+  },
+  {
+    "nombre": "Jorge Delgado Flores",
+    "unidad organizativa": "Informática",
+    "correo electronico": "jorge.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Gerardo Ortiz Castillo",
+    "unidad organizativa": "Administración",
+    "correo electronico": "gerardo.ortiz@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Mateo Guzmán Gutiérrez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "monica.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "José Mendoza Navarro",
+    "unidad organizativa": "Logística",
+    "correo electronico": "jose.mendoza2@ejemplo.com"
+  },
+  {
+    "nombre": "Andrés Gabriela Castro Gómez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "andres.castro@ejemplo.com"
+  },
+  {
+    "nombre": "Roberto Valentina Gutiérrez Mendoza",
+    "unidad organizativa": "Logística",
+    "correo electronico": "roberto.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia Camila Delgado Juárez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "natalia.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Valentina Adriana Castro Calderón",
+    "unidad organizativa": "Administración",
+    "correo electronico": "valentina.castro@ejemplo.com"
+  },
+  {
+    "nombre": "Rodrigo Juárez Sánchez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "rodrigo.juarez@ejemplo.com"
+  },
+  {
+    "nombre": "Juan Torres Soto",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "juan.torres@ejemplo.com"
+  },
+  {
+    "nombre": "Luis Moreno Gómez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "luis.moreno@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Camila Romero Moreno",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "adriana.romero@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Raúl Guzmán Pérez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "monica.guzman2@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Héctor García López",
+    "unidad organizativa": "Logística",
+    "correo electronico": "manuel.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Navarro García",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "lucia.navarro@ejemplo.com"
+  },
+  {
+    "nombre": "Carolina Lucía Jiménez Domínguez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "carolina.jimenez@ejemplo.com"
+  },
+  {
+    "nombre": "Gerardo Hernández Díaz",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "gerardo.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Isabella González Domínguez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "isabella.gonzalez2@ejemplo.com"
+  },
+  {
+    "nombre": "Luis Castro Ramos",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "luis.castro@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Regina Calderón Guzmán",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "fernanda.calderon@ejemplo.com"
+  },
+  {
+    "nombre": "Rodrigo López López",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "rodrigo.lopez@ejemplo.com"
+  },
+  {
+    "nombre": "Roberto Vázquez Velázquez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "roberto.vazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Eduardo Herrera Herrera",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "eduardo.herrera2@ejemplo.com"
+  },
+  {
+    "nombre": "Diana Tomás Rojas Mendoza",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "diana.rojas@ejemplo.com"
+  },
+  {
+    "nombre": "Roberto Emilio Domínguez García",
+    "unidad organizativa": "Administración",
+    "correo electronico": "roberto.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Hugo Sánchez García",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "hugo.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Hugo Fernando Aguilar Ramírez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "hugo.aguilar@ejemplo.com"
+  },
+  {
+    "nombre": "Emilio Manuel Gutiérrez Hernández",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "emilio.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Héctor Hernández Romero",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "hector.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Javier Vargas Calderón",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "javier.vargas@ejemplo.com"
+  },
+  {
+    "nombre": "Miguel Sofía Ramírez Jiménez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "miguel.ramirez@ejemplo.com"
+  },
+  {
+    "nombre": "Sebastián Sofía Álvarez Hernández",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "sebastian.alvarez2@ejemplo.com"
+  },
+  {
+    "nombre": "Claudia Vázquez Flores",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "claudia.vazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Carolina Flores Herrera",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "carolina.flores@ejemplo.com"
+  },
+  {
+    "nombre": "Carlos Navarro Rodríguez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "carlos.navarro@ejemplo.com"
+  },
+  {
+    "nombre": "Regina Calderón Reyes",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "regina.calderon@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Soto Sánchez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "monica.soto@ejemplo.com"
+  },
+  {
+    "nombre": "Sofía Cortés Soto",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "sofia.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Héctor López Moreno",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "hector.lopez@ejemplo.com"
+  },
+  {
+    "nombre": "Diego Martínez Rodríguez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "diego.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia López Cortés",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "natalia.lopez@ejemplo.com"
+  },
+  {
+    "nombre": "Hugo Lucía Herrera Díaz",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "hugo.herrera@ejemplo.com"
+  },
+  {
+    "nombre": "Fernando Natalia Herrera González",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "fernando.herrera2@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Diego Medina Rivera",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "adriana.medina@ejemplo.com"
+  },
+  {
+    "nombre": "Mariana Aguilar Morales",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "mariana.aguilar@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Ríos Herrera",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "fernanda.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Fernando Romero Díaz",
+    "unidad organizativa": "Logística",
+    "correo electronico": "fernando.romero@ejemplo.com"
+  },
+  {
+    "nombre": "Miguel Guzmán Rivera",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "miguel.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Claudia Calderón Velázquez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "claudia.calderon@ejemplo.com"
+  },
+  {
+    "nombre": "Carolina Gabriela Rivera Flores",
+    "unidad organizativa": "Administración",
+    "correo electronico": "carolina.rivera@ejemplo.com"
+  },
+  {
+    "nombre": "Beatriz Mariana Domínguez Martínez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "beatriz.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Ricardo Sánchez González",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "ricardo.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Hugo Salazar Álvarez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "hugo.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Jorge Sofía Romero Ortiz",
+    "unidad organizativa": "Administración",
+    "correo electronico": "jorge.romero@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Vázquez Flores",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "arturo.vazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Gabriela Beatriz Navarro Guzmán",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "gabriela.navarro@ejemplo.com"
+  },
+  {
+    "nombre": "Francisco Andrés Morales Pérez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "francisco.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Ximena Navarro Vargas",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "ximena.navarro@ejemplo.com"
+  },
+  {
+    "nombre": "Regina Andrea Díaz Hernández",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "regina.diaz@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Domínguez Rojas",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "ana.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Andrés Torres Calderón",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "andres.torres@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Diana Ortiz Moreno",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "manuel.ortiz@ejemplo.com"
+  },
+  {
+    "nombre": "Rodrigo Delgado Pérez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "rodrigo.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Miguel Hernández Jiménez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "monica.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Paola Castro Morales",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "paola.castro@ejemplo.com"
+  },
+  {
+    "nombre": "Paola Hernández Sánchez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "paola.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Francisco López Calderón",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "francisco.lopez@ejemplo.com"
+  },
+  {
+    "nombre": "Elena Reyes Salazar",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "elena.reyes@ejemplo.com"
+  },
+  {
+    "nombre": "Hugo Emilio Rivera Castro",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "hugo.rivera@ejemplo.com"
+  },
+  {
+    "nombre": "Diana Renata Delgado Castro",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "diana.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Alejandro Chávez Torres",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "alejandro.chavez@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Carlos Gutiérrez Mendoza",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "tomas.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Mateo Adriana Cortés Calderón",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "mateo.cortes2@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Ríos Cruz",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "monica.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Patricia Diana Velázquez Morales",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "patricia.velazquez2@ejemplo.com"
+  },
+  {
+    "nombre": "Ricardo Hernández Pérez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "ricardo.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Diana Cortés Ramírez",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "diana.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Emilio Morales Calderón",
+    "unidad organizativa": "Informática",
+    "correo electronico": "emilio.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Daniela Herrera Martínez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "daniela.herrera@ejemplo.com"
+  },
+  {
+    "nombre": "Silvia Rojas Cruz",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "silvia.rojas@ejemplo.com"
+  },
+  {
+    "nombre": "Alejandro Eduardo Martínez Herrera",
+    "unidad organizativa": "Logística",
+    "correo electronico": "alejandro.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Sebastián Beatriz Ruiz Guzmán",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "sebastian.ruiz@ejemplo.com"
+  },
+  {
+    "nombre": "Elena Natalia Ríos Rojas",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "elena.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Roberto Delgado González",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "roberto.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Pérez Soto",
+    "unidad organizativa": "Logística",
+    "correo electronico": "veronica.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Andrea Regina Guzmán Castro",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "andrea.guzman2@ejemplo.com"
+  },
+  {
+    "nombre": "Isabella Ríos Hernández",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "isabella.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Eduardo Laura Rodríguez Domínguez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "eduardo.rodriguez@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Guzmán Chávez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "fernanda.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "José Raúl Calderón Castillo",
+    "unidad organizativa": "Informática",
+    "correo electronico": "jose.calderon@ejemplo.com"
+  },
+  {
+    "nombre": "Fernando Mendoza Sánchez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "fernando.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Mateo Hugo Moreno Sánchez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "mateo.moreno@ejemplo.com"
+  },
+  {
+    "nombre": "Iván Arturo Pérez Castro",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "ivan.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Eduardo Vargas Navarro",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "eduardo.vargas@ejemplo.com"
+  },
+  {
+    "nombre": "Claudia Delgado González",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "claudia.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Juárez Jiménez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "fernanda.juarez@ejemplo.com"
+  },
+  {
+    "nombre": "José Gerardo González Rivera",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "jose.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Vázquez Jiménez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "veronica.vazquez2@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica González Gutiérrez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "monica.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Ricardo Gómez Romero",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "ricardo.gomez@ejemplo.com"
+  },
+  {
+    "nombre": "Rosa Regina Rojas Gómez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "rosa.rojas@ejemplo.com"
+  },
+  {
+    "nombre": "Andrea Rodrigo Cruz Hernández",
+    "unidad organizativa": "Administración",
+    "correo electronico": "andrea.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Raúl Hernández Pérez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "raul.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Óscar Cortés Jiménez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "oscar.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Andrés Pérez Reyes",
+    "unidad organizativa": "Informática",
+    "correo electronico": "ana.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Santiago Castro Ortiz",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "santiago.castro@ejemplo.com"
+  },
+  {
+    "nombre": "Luis Beatriz Hernández Rojas",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "luis.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Andrés Calderón Rojas",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "andres.calderon@ejemplo.com"
+  },
+  {
+    "nombre": "Ricardo Ramos Morales",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "ricardo.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "Laura Díaz Martínez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "laura.diaz@ejemplo.com"
+  },
+  {
+    "nombre": "Sofía Moreno Flores",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "sofia.moreno@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Jiménez Aguilar",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "arturo.jimenez@ejemplo.com"
+  },
+  {
+    "nombre": "Laura Torres Domínguez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "laura.torres@ejemplo.com"
+  },
+  {
+    "nombre": "Diana Gómez Morales",
+    "unidad organizativa": "Informática",
+    "correo electronico": "diana.gomez@ejemplo.com"
+  },
+  {
+    "nombre": "Valentina Gutiérrez Delgado",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "valentina.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Jorge Ríos Aguilar",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "jorge.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Gerardo González Romero",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "gerardo.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Santiago Lucía Mendoza Vázquez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "santiago.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Iván Gutiérrez Cortés",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "ivan.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Rodrigo Ruiz Sánchez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "rodrigo.ruiz@ejemplo.com"
+  },
+  {
+    "nombre": "Miguel Alejandro Sánchez Medina",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "miguel.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Andrea González Vázquez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "andrea.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Juan Carlos García Álvarez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "juan.garcia2@ejemplo.com"
+  },
+  {
+    "nombre": "Renata Mendoza Ortiz",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "renata.mendoza2@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Velázquez Guzmán",
+    "unidad organizativa": "Informática",
+    "correo electronico": "adriana.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Paola Diana Soto Gómez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "paola.soto@ejemplo.com"
+  },
+  {
+    "nombre": "María Moreno Ramírez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "maria.moreno@ejemplo.com"
+  },
+  {
+    "nombre": "Ricardo Natalia Mendoza Rivera",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "ricardo.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Fernando Ruiz López",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "fernando.ruiz@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Daniela Ríos Romero",
+    "unidad organizativa": "Logística",
+    "correo electronico": "lucia.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Santiago Delgado Morales",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "santiago.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Laura Guzmán Díaz",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "laura.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Óscar Paola Cortés Pérez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "oscar.cortes2@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Daniela Cruz Vázquez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "adriana.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Francisco Martínez González",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "francisco.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Diana Martínez Salazar",
+    "unidad organizativa": "Logística",
+    "correo electronico": "diana.martinez2@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Gutiérrez Sánchez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "fernanda.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Miguel Claudia Cruz Rojas",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "miguel.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Carolina García Rodríguez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "carolina.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Gabriela Javier Morales Ortiz",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "gabriela.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Claudia Alejandro Reyes Hernández",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "claudia.reyes@ejemplo.com"
+  },
+  {
+    "nombre": "Alejandro Domínguez González",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "alejandro.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Iván Domínguez Salazar",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "ivan.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Andrea Héctor Hernández Gutiérrez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "andrea.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Ximena Cortés Álvarez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "ximena.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Andrés Juárez Pérez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "andres.juarez@ejemplo.com"
+  },
+  {
+    "nombre": "Rodrigo Sofía Delgado Vargas",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "rodrigo.delgado2@ejemplo.com"
+  },
+  {
+    "nombre": "Silvia Elena Gómez Velázquez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "silvia.gomez@ejemplo.com"
+  },
+  {
+    "nombre": "Gabriela Calderón Guzmán",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "gabriela.calderon@ejemplo.com"
+  },
+  {
+    "nombre": "Beatriz Raúl Guzmán Álvarez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "beatriz.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena Luis Juárez Castro",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "jimena.juarez@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Ramírez Moreno",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "adriana.ramirez@ejemplo.com"
+  },
+  {
+    "nombre": "Juan Flores Romero",
+    "unidad organizativa": "Logística",
+    "correo electronico": "juan.flores@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Mendoza Sánchez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "tomas.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Carolina González Soto",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "carolina.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Miguel Rodríguez Cruz",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "miguel.rodriguez2@ejemplo.com"
+  },
+  {
+    "nombre": "Juan Gerardo Calderón Hernández",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "juan.calderon@ejemplo.com"
+  },
+  {
+    "nombre": "Carlos López Mendoza",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "carlos.lopez@ejemplo.com"
+  },
+  {
+    "nombre": "Emilio Hernández Castro",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "emilio.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Raúl Vázquez Rivera",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "raul.vazquez2@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Flores Ortiz",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "monica.flores@ejemplo.com"
+  },
+  {
+    "nombre": "Juan Álvarez Navarro",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "juan.alvarez3@ejemplo.com"
+  },
+  {
+    "nombre": "Rosa Vázquez Gutiérrez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "rosa.vazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Roberto Díaz Ruiz",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "roberto.diaz@ejemplo.com"
+  },
+  {
+    "nombre": "Paola Cruz Soto",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "paola.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Mendoza Juárez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "veronica.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena López Castillo",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "jimena.lopez2@ejemplo.com"
+  },
+  {
+    "nombre": "Rosa Herrera Flores",
+    "unidad organizativa": "Administración",
+    "correo electronico": "rosa.herrera@ejemplo.com"
+  },
+  {
+    "nombre": "Laura Ximena Pérez Mendoza",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "laura.perez2@ejemplo.com"
+  },
+  {
+    "nombre": "Francisco Velázquez López",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "francisco.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Roberto Mendoza González",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "roberto.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena Aguilar Vázquez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "jimena.aguilar@ejemplo.com"
+  },
+  {
+    "nombre": "Santiago Cruz López",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "santiago.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Ricardo Calderón Reyes",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "ricardo.calderon@ejemplo.com"
+  },
+  {
+    "nombre": "Mariana Diana Juárez Ortiz",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "mariana.juarez@ejemplo.com"
+  },
+  {
+    "nombre": "Miguel Ruiz Ruiz",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "miguel.ruiz@ejemplo.com"
+  },
+  {
+    "nombre": "Andrea Rodríguez Ruiz",
+    "unidad organizativa": "Logística",
+    "correo electronico": "andrea.rodriguez@ejemplo.com"
+  },
+  {
+    "nombre": "Patricia Rivera Martínez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "patricia.rivera@ejemplo.com"
+  },
+  {
+    "nombre": "Sofía Emilio Jiménez Torres",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "sofia.jimenez@ejemplo.com"
+  },
+  {
+    "nombre": "Patricia Daniela Soto Morales",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "patricia.soto2@ejemplo.com"
+  },
+  {
+    "nombre": "Elena Gómez Morales",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "elena.gomez@ejemplo.com"
+  },
+  {
+    "nombre": "Renata Guzmán Romero",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "renata.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Pedro Herrera Rodríguez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "pedro.herrera@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Sebastián Domínguez Velázquez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "adriana.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Camila Sánchez Aguilar",
+    "unidad organizativa": "Administración",
+    "correo electronico": "camila.sanchez2@ejemplo.com"
+  },
+  {
+    "nombre": "Gabriela Guzmán Domínguez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "gabriela.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Carlos Mendoza Castro",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "carlos.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Miguel Martínez Soto",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "miguel.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Moreno Mendoza",
+    "unidad organizativa": "Logística",
+    "correo electronico": "fernanda.moreno@ejemplo.com"
+  },
+  {
+    "nombre": "Ximena Moreno Castillo",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "ximena.moreno@ejemplo.com"
+  },
+  {
+    "nombre": "José Alejandro Mendoza Salazar",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "jose.mendoza3@ejemplo.com"
+  },
+  {
+    "nombre": "Jorge Mónica Cortés Mendoza",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "jorge.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Mariana Cortés Pérez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "mariana.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Vargas Reyes",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "veronica.vargas@ejemplo.com"
+  },
+  {
+    "nombre": "Beatriz Vázquez Flores",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "beatriz.vazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Óscar Rojas Pérez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "oscar.rojas@ejemplo.com"
+  },
+  {
+    "nombre": "Silvia Rodríguez García",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "silvia.rodriguez@ejemplo.com"
+  },
+  {
+    "nombre": "Rodrigo Domínguez Velázquez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "rodrigo.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Claudia Cruz Soto",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "claudia.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Juan Paola Díaz Domínguez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "juan.diaz@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Ramos Morales",
+    "unidad organizativa": "Administración",
+    "correo electronico": "veronica.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "Silvia Ramos Martínez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "silvia.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "Valentina Gómez Romero",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "valentina.gomez@ejemplo.com"
+  },
+  {
+    "nombre": "Paola Martínez Martínez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "paola.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Raúl Carlos Velázquez Jiménez",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "raul.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "María Gutiérrez Jiménez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "maria.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Eduardo Castro Romero",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "eduardo.castro@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Laura Ramos Rivera",
+    "unidad organizativa": "Informática",
+    "correo electronico": "adriana.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Pérez Mendoza",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "veronica.perez2@ejemplo.com"
+  },
+  {
+    "nombre": "Isabella Laura Morales Cruz",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "isabella.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Raúl Sánchez García",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "raul.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Claudia Natalia Romero Ríos",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "claudia.romero@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Medina Soto",
+    "unidad organizativa": "Informática",
+    "correo electronico": "manuel.medina@ejemplo.com"
+  },
+  {
+    "nombre": "Mariana Ruiz Medina",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "mariana.ruiz@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Moreno Reyes",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "tomas.moreno@ejemplo.com"
+  },
+  {
+    "nombre": "Mateo Miguel Mendoza Díaz",
+    "unidad organizativa": "Administración",
+    "correo electronico": "mateo.mendoza2@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia Sebastián Hernández Velázquez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "natalia.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Laura Ramos López",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "laura.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "Silvia Mendoza Cortés",
+    "unidad organizativa": "Administración",
+    "correo electronico": "silvia.mendoza2@ejemplo.com"
+  },
+  {
+    "nombre": "Daniela Salazar Jiménez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "daniela.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica José Gómez Ramos",
+    "unidad organizativa": "Logística",
+    "correo electronico": "veronica.gomez@ejemplo.com"
+  },
+  {
+    "nombre": "Emilio Luis Calderón Martínez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "emilio.calderon@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Ramos Navarro",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "manuel.ramos2@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Álvarez Ramos",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "adriana.alvarez@ejemplo.com"
+  },
+  {
+    "nombre": "Paola Guzmán Álvarez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "paola.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Lucía Navarro Soto",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "arturo.navarro@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Castro Torres",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "manuel.castro@ejemplo.com"
+  },
+  {
+    "nombre": "Raúl Ramírez Ruiz",
+    "unidad organizativa": "Administración",
+    "correo electronico": "raul.ramirez@ejemplo.com"
+  },
+  {
+    "nombre": "Renata Mateo Moreno Rivera",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "renata.moreno@ejemplo.com"
+  },
+  {
+    "nombre": "Iván Jiménez Ramírez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "ivan.jimenez@ejemplo.com"
+  },
+  {
+    "nombre": "Fernando Iván Castro Martínez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "fernando.castro@ejemplo.com"
+  },
+  {
+    "nombre": "Carolina García Gómez",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "carolina.garcia2@ejemplo.com"
+  },
+  {
+    "nombre": "Sofía Cruz Pérez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "sofia.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Óscar Claudia Velázquez Cortés",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "oscar.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Miguel Calderón Medina",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "miguel.calderon@ejemplo.com"
+  },
+  {
+    "nombre": "Francisco Paola Salazar Gómez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "francisco.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Óscar Díaz Reyes",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "arturo.diaz@ejemplo.com"
+  },
+  {
+    "nombre": "Santiago Juárez García",
+    "unidad organizativa": "Administración",
+    "correo electronico": "santiago.juarez@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Alejandro Delgado Aguilar",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "adriana.delgado2@ejemplo.com"
+  },
+  {
+    "nombre": "Francisco Aguilar Mendoza",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "francisco.aguilar@ejemplo.com"
+  },
+  {
+    "nombre": "María Patricia Martínez Moreno",
+    "unidad organizativa": "Informática",
+    "correo electronico": "maria.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Sánchez García",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "adriana.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Rodrigo María Medina Medina",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "rodrigo.medina@ejemplo.com"
+  },
+  {
+    "nombre": "Diego Delgado Vázquez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "diego.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Ruiz Jiménez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "monica.ruiz@ejemplo.com"
+  },
+  {
+    "nombre": "Pedro Ramírez Álvarez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "pedro.ramirez@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena Iván Cortés Rodríguez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "jimena.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Ramos Castro",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "veronica.ramos2@ejemplo.com"
+  },
+  {
+    "nombre": "Gabriela Reyes Rojas",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "gabriela.reyes@ejemplo.com"
+  },
+  {
+    "nombre": "Emilio López Reyes",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "emilio.lopez@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Domínguez Medina",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "adriana.dominguez2@ejemplo.com"
+  },
+  {
+    "nombre": "Claudia Calderón Díaz",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "claudia.calderon2@ejemplo.com"
+  },
+  {
+    "nombre": "Jorge Martínez Rodríguez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "jorge.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Carolina Guzmán Domínguez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "carolina.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Renata Juárez Gutiérrez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "renata.juarez@ejemplo.com"
+  },
+  {
+    "nombre": "Héctor Cruz Soto",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "hector.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Diego Domínguez Calderón",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "diego.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Sebastián Sánchez Ortiz",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "sebastian.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Juan Beatriz Cortés Mendoza",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "juan.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Iván Domínguez Ortiz",
+    "unidad organizativa": "Administración",
+    "correo electronico": "ivan.dominguez2@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Mendoza Velázquez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "manuel.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Fernando Sebastián Delgado Romero",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "fernando.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Silvia José González Moreno",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "silvia.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Gerardo Renata Flores Flores",
+    "unidad organizativa": "Informática",
+    "correo electronico": "gerardo.flores@ejemplo.com"
+  },
+  {
+    "nombre": "José Gutiérrez Morales",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "jose.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Paola Carlos Ramírez Delgado",
+    "unidad organizativa": "Logística",
+    "correo electronico": "paola.ramirez@ejemplo.com"
+  },
+  {
+    "nombre": "Gabriela Jiménez Morales",
+    "unidad organizativa": "Logística",
+    "correo electronico": "gabriela.jimenez@ejemplo.com"
+  },
+  {
+    "nombre": "Ximena Jiménez Díaz",
+    "unidad organizativa": "Informática",
+    "correo electronico": "ximena.jimenez@ejemplo.com"
+  },
+  {
+    "nombre": "Daniela Hernández Vázquez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "daniela.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Carlos Guzmán Torres",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "carlos.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Mariana López Herrera",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "mariana.lopez@ejemplo.com"
+  },
+  {
+    "nombre": "Diego Juárez Rivera",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "diego.juarez@ejemplo.com"
+  },
+  {
+    "nombre": "Hugo Mónica García Chávez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "hugo.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Carolina Álvarez Chávez",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "carolina.alvarez@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Navarro Vargas",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "adriana.navarro@ejemplo.com"
+  },
+  {
+    "nombre": "Sofía Hugo Rojas García",
+    "unidad organizativa": "Logística",
+    "correo electronico": "sofia.rojas@ejemplo.com"
+  },
+  {
+    "nombre": "Regina Carlos Flores Chávez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "regina.flores@ejemplo.com"
+  },
+  {
+    "nombre": "Renata Hernández Cortés",
+    "unidad organizativa": "Logística",
+    "correo electronico": "renata.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Luis Carlos Rojas Rivera",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "luis.rojas@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Romero Delgado",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "fernanda.romero@ejemplo.com"
+  },
+  {
+    "nombre": "Sebastián Óscar García Velázquez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "sebastian.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Javier Castillo Vargas",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "javier.castillo@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Mendoza Moreno",
+    "unidad organizativa": "Logística",
+    "correo electronico": "arturo.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Pedro Juárez Rodríguez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "pedro.juarez@ejemplo.com"
+  },
+  {
+    "nombre": "Óscar Arturo Ruiz Moreno",
+    "unidad organizativa": "Logística",
+    "correo electronico": "oscar.ruiz@ejemplo.com"
+  },
+  {
+    "nombre": "Camila Óscar Flores Álvarez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "camila.flores@ejemplo.com"
+  },
+  {
+    "nombre": "Beatriz Sánchez López",
+    "unidad organizativa": "Logística",
+    "correo electronico": "beatriz.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Pedro Carlos Martínez Domínguez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "pedro.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Pedro García García",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "pedro.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia Torres García",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "natalia.torres@ejemplo.com"
+  },
+  {
+    "nombre": "Renata Paola Rodríguez Jiménez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "renata.rodriguez@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Ramos Cruz",
+    "unidad organizativa": "Administración",
+    "correo electronico": "ana.ramos2@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Mendoza Ortiz",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "fernanda.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Óscar Laura Vázquez Ramos",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "oscar.vazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Isabella Ríos Torres",
+    "unidad organizativa": "Administración",
+    "correo electronico": "isabella.rios2@ejemplo.com"
+  },
+  {
+    "nombre": "Laura Mendoza Hernández",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "laura.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia Rivera Ríos",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "natalia.rivera@ejemplo.com"
+  },
+  {
+    "nombre": "José Mendoza Chávez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "jose.mendoza4@ejemplo.com"
+  },
+  {
+    "nombre": "Rodrigo Iván Delgado Delgado",
+    "unidad organizativa": "Informática",
+    "correo electronico": "rodrigo.delgado3@ejemplo.com"
+  },
+  {
+    "nombre": "Camila Sebastián Castillo Rodríguez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "camila.castillo@ejemplo.com"
+  },
+  {
+    "nombre": "Francisco Morales Gutiérrez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "francisco.morales2@ejemplo.com"
+  },
+  {
+    "nombre": "Emilio Jorge Cortés Herrera",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "emilio.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Elena Natalia Castillo Vargas",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "elena.castillo@ejemplo.com"
+  },
+  {
+    "nombre": "Francisco Velázquez Torres",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "francisco.velazquez2@ejemplo.com"
+  },
+  {
+    "nombre": "Mariana Torres Navarro",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "mariana.torres@ejemplo.com"
+  },
+  {
+    "nombre": "Diego Álvarez Cruz",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "diego.alvarez@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Vargas López",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "monica.vargas@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Luis Flores Hernández",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "tomas.flores2@ejemplo.com"
+  },
+  {
+    "nombre": "Mariana Ortiz Romero",
+    "unidad organizativa": "Logística",
+    "correo electronico": "mariana.ortiz@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Patricia Reyes Moreno",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "monica.reyes@ejemplo.com"
+  },
+  {
+    "nombre": "Camila Gómez Velázquez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "camila.gomez@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Ríos Cortés",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "arturo.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Patricia García Castro",
+    "unidad organizativa": "Logística",
+    "correo electronico": "patricia.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Rosa Ricardo Aguilar Flores",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "rosa.aguilar@ejemplo.com"
+  },
+  {
+    "nombre": "Patricia Sánchez Torres",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "patricia.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Santiago Sofía Gómez Mendoza",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "santiago.gomez@ejemplo.com"
+  },
+  {
+    "nombre": "José Herrera Juárez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "jose.herrera@ejemplo.com"
+  },
+  {
+    "nombre": "Mariana Torres Morales",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "mariana.torres2@ejemplo.com"
+  },
+  {
+    "nombre": "Ximena Guzmán Soto",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "ximena.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Soto Domínguez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "veronica.soto@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Camila Moreno Soto",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "adriana.moreno@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia Ramírez Ruiz",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "natalia.ramirez@ejemplo.com"
+  },
+  {
+    "nombre": "Fernando Guzmán Castro",
+    "unidad organizativa": "Administración",
+    "correo electronico": "fernando.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Andrea Herrera Pérez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "manuel.herrera@ejemplo.com"
+  },
+  {
+    "nombre": "Hugo Gómez Vargas",
+    "unidad organizativa": "Informática",
+    "correo electronico": "hugo.gomez@ejemplo.com"
+  },
+  {
+    "nombre": "Roberto Soto Rivera",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "roberto.soto@ejemplo.com"
+  },
+  {
+    "nombre": "Mariana Díaz López",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "mariana.diaz@ejemplo.com"
+  },
+  {
+    "nombre": "Patricia Sánchez Ríos",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "patricia.sanchez2@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Ramírez Jiménez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "adriana.ramirez2@ejemplo.com"
+  },
+  {
+    "nombre": "Juan Pérez Cortés",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "juan.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Pedro Alejandro Gutiérrez Ramírez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "pedro.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Flores Ríos",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "tomas.flores3@ejemplo.com"
+  },
+  {
+    "nombre": "Héctor Ricardo Herrera Flores",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "hector.herrera@ejemplo.com"
+  },
+  {
+    "nombre": "Paola Valentina Ramos Gómez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "paola.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "Silvia Javier Gómez Pérez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "silvia.gomez2@ejemplo.com"
+  },
+  {
+    "nombre": "Isabella Ricardo Castro Calderón",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "isabella.castro2@ejemplo.com"
+  },
+  {
+    "nombre": "Javier Gómez Torres",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "javier.gomez@ejemplo.com"
+  },
+  {
+    "nombre": "Alejandro Carlos Cruz Aguilar",
+    "unidad organizativa": "Informática",
+    "correo electronico": "alejandro.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Laura Salazar González",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "laura.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Francisco Ríos Chávez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "francisco.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Gutiérrez Gómez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "monica.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Mateo Eduardo Díaz Vázquez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "mateo.diaz@ejemplo.com"
+  },
+  {
+    "nombre": "Carolina Delgado Soto",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "carolina.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Diana Ramírez García",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "diana.ramirez@ejemplo.com"
+  },
+  {
+    "nombre": "Mateo Óscar Flores Morales",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "mateo.flores@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Gutiérrez Guzmán",
+    "unidad organizativa": "Logística",
+    "correo electronico": "arturo.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Francisco Herrera Castillo",
+    "unidad organizativa": "Informática",
+    "correo electronico": "francisco.herrera2@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena Pérez Pérez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "jimena.perez2@ejemplo.com"
+  },
+  {
+    "nombre": "Santiago Ricardo Aguilar Díaz",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "santiago.aguilar@ejemplo.com"
+  },
+  {
+    "nombre": "Iván Moreno Martínez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "ivan.moreno@ejemplo.com"
+  },
+  {
+    "nombre": "Paola Camila Medina Castillo",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "paola.medina@ejemplo.com"
+  },
+  {
+    "nombre": "Diana Torres Cortés",
+    "unidad organizativa": "Logística",
+    "correo electronico": "diana.torres@ejemplo.com"
+  },
+  {
+    "nombre": "Camila Ríos Ruiz",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "camila.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Paola Calderón Delgado",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "paola.calderon@ejemplo.com"
+  },
+  {
+    "nombre": "Camila Soto Jiménez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "camila.soto@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Romero Gutiérrez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "ana.romero@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia Ruiz Ortiz",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "natalia.ruiz@ejemplo.com"
+  },
+  {
+    "nombre": "Héctor Sánchez Ruiz",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "hector.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Beatriz Reyes Velázquez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "beatriz.reyes@ejemplo.com"
+  },
+  {
+    "nombre": "Ricardo Soto Mendoza",
+    "unidad organizativa": "Informática",
+    "correo electronico": "ricardo.soto@ejemplo.com"
+  },
+  {
+    "nombre": "Pedro Medina Sánchez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "pedro.medina@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Salazar Ramírez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "ana.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Gerardo Eduardo García Castro",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "gerardo.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Pedro Rodríguez Mendoza",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "ana.rodriguez@ejemplo.com"
+  },
+  {
+    "nombre": "Rosa Hernández Hernández",
+    "unidad organizativa": "Logística",
+    "correo electronico": "rosa.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena Moreno Herrera",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "jimena.moreno@ejemplo.com"
+  },
+  {
+    "nombre": "Óscar Jiménez Castro",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "oscar.jimenez@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Rodríguez Hernández",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "lucia.rodriguez@ejemplo.com"
+  },
+  {
+    "nombre": "Fernando Domínguez Velázquez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "fernando.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Castro Soto",
+    "unidad organizativa": "Administración",
+    "correo electronico": "adriana.castro@ejemplo.com"
+  },
+  {
+    "nombre": "Camila Javier Ramírez Romero",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "camila.ramirez@ejemplo.com"
+  },
+  {
+    "nombre": "José Alejandro Salazar Vázquez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "jose.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Óscar Reyes Vargas",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "oscar.reyes@ejemplo.com"
+  },
+  {
+    "nombre": "Rosa Delgado Jiménez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "rosa.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Eduardo Castro Rodríguez",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "eduardo.castro2@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia Carolina Rodríguez Rojas",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "natalia.rodriguez@ejemplo.com"
+  },
+  {
+    "nombre": "Emilio Diana Guzmán Ramos",
+    "unidad organizativa": "Informática",
+    "correo electronico": "emilio.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Carolina Iván Navarro Gutiérrez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "carolina.navarro@ejemplo.com"
+  },
+  {
+    "nombre": "Renata Emilio Castro Morales",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "renata.castro@ejemplo.com"
+  },
+  {
+    "nombre": "Ximena Moreno Reyes",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "ximena.moreno2@ejemplo.com"
+  },
+  {
+    "nombre": "Gerardo Vargas Jiménez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "gerardo.vargas@ejemplo.com"
+  },
+  {
+    "nombre": "Daniela Vázquez Ortiz",
+    "unidad organizativa": "Informática",
+    "correo electronico": "daniela.vazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Carolina Andrés Juárez Morales",
+    "unidad organizativa": "Informática",
+    "correo electronico": "carolina.juarez@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Gabriela Jiménez Moreno",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "tomas.jimenez@ejemplo.com"
+  },
+  {
+    "nombre": "Iván Ana Salazar Gómez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "ivan.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Jorge Isabella Ríos Martínez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "jorge.rios2@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Díaz Sánchez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "adriana.diaz@ejemplo.com"
+  },
+  {
+    "nombre": "Ximena Gabriela González Calderón",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "ximena.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "María Natalia Gutiérrez Mendoza",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "maria.gutierrez2@ejemplo.com"
+  },
+  {
+    "nombre": "Jorge Pedro García Ortiz",
+    "unidad organizativa": "Informática",
+    "correo electronico": "jorge.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Diego Chávez Navarro",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "diego.chavez@ejemplo.com"
+  },
+  {
+    "nombre": "Valentina Paola Reyes Díaz",
+    "unidad organizativa": "Informática",
+    "correo electronico": "valentina.reyes@ejemplo.com"
+  },
+  {
+    "nombre": "Laura Jiménez Rojas",
+    "unidad organizativa": "Logística",
+    "correo electronico": "laura.jimenez@ejemplo.com"
+  },
+  {
+    "nombre": "Hugo Castillo Vázquez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "hugo.castillo@ejemplo.com"
+  },
+  {
+    "nombre": "José Fernanda Cortés Vázquez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "jose.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Hugo Ximena Flores Torres",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "hugo.flores@ejemplo.com"
+  },
+  {
+    "nombre": "Sofía Delgado Guzmán",
+    "unidad organizativa": "Informática",
+    "correo electronico": "sofia.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Pedro Gutiérrez Delgado",
+    "unidad organizativa": "Logística",
+    "correo electronico": "fernanda.gutierrez2@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Pérez Rodríguez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "tomas.perez3@ejemplo.com"
+  },
+  {
+    "nombre": "Claudia Velázquez Herrera",
+    "unidad organizativa": "Logística",
+    "correo electronico": "claudia.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Delgado Sánchez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "arturo.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Herrera Romero",
+    "unidad organizativa": "Administración",
+    "correo electronico": "lucia.herrera@ejemplo.com"
+  },
+  {
+    "nombre": "Juan Verónica Díaz Domínguez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "juan.diaz2@ejemplo.com"
+  },
+  {
+    "nombre": "María Guzmán Velázquez",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "maria.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Sofía Pérez Juárez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "sofia.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Ximena Díaz Medina",
+    "unidad organizativa": "Administración",
+    "correo electronico": "ximena.diaz@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Adriana Vázquez Ramírez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "veronica.vazquez3@ejemplo.com"
+  },
+  {
+    "nombre": "María Gutiérrez Delgado",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "maria.gutierrez3@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia Mateo Flores Ríos",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "natalia.flores@ejemplo.com"
+  },
+  {
+    "nombre": "Javier Mónica Martínez García",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "javier.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Javier Torres Ríos",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "javier.torres@ejemplo.com"
+  },
+  {
+    "nombre": "Regina Francisco Ruiz Juárez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "regina.ruiz@ejemplo.com"
+  },
+  {
+    "nombre": "Gabriela Javier Navarro Reyes",
+    "unidad organizativa": "Administración",
+    "correo electronico": "gabriela.navarro2@ejemplo.com"
+  },
+  {
+    "nombre": "Diego Héctor Domínguez Velázquez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "diego.dominguez2@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Cruz Navarro",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "fernanda.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Claudia Ramos Aguilar",
+    "unidad organizativa": "Informática",
+    "correo electronico": "claudia.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Soto Vargas",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "veronica.soto2@ejemplo.com"
+  },
+  {
+    "nombre": "Raúl Elena Ruiz Morales",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "raul.ruiz@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Manuel González Gómez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "fernanda.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Iván García Ramos",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "ivan.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Raúl Patricia Rivera Romero",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "raul.rivera@ejemplo.com"
+  },
+  {
+    "nombre": "Paola Gutiérrez Rodríguez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "paola.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Sebastián García Díaz",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "manuel.garcia2@ejemplo.com"
+  },
+  {
+    "nombre": "Diego Verónica Morales González",
+    "unidad organizativa": "Administración",
+    "correo electronico": "diego.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Silvia Ruiz Herrera",
+    "unidad organizativa": "Informática",
+    "correo electronico": "silvia.ruiz@ejemplo.com"
+  },
+  {
+    "nombre": "Javier Emilio Álvarez Navarro",
+    "unidad organizativa": "Logística",
+    "correo electronico": "javier.alvarez@ejemplo.com"
+  },
+  {
+    "nombre": "Miguel Pedro Salazar Guzmán",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "miguel.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Diego Soto Jiménez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "diego.soto3@ejemplo.com"
+  },
+  {
+    "nombre": "Hugo Sánchez Jiménez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "hugo.sanchez2@ejemplo.com"
+  },
+  {
+    "nombre": "Raúl Renata Martínez Ruiz",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "raul.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena Fernando Rodríguez Romero",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "jimena.rodriguez@ejemplo.com"
+  },
+  {
+    "nombre": "Camila Soto Pérez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "camila.soto2@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia Gabriela Medina Cortés",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "natalia.medina@ejemplo.com"
+  },
+  {
+    "nombre": "Valentina Calderón Navarro",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "valentina.calderon@ejemplo.com"
+  },
+  {
+    "nombre": "Isabella Navarro Rodríguez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "isabella.navarro@ejemplo.com"
+  },
+  {
+    "nombre": "Andrea Chávez Vargas",
+    "unidad organizativa": "Administración",
+    "correo electronico": "andrea.chavez@ejemplo.com"
+  },
+  {
+    "nombre": "Valentina Hernández Sánchez",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "valentina.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Daniela Juárez Juárez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "daniela.juarez@ejemplo.com"
+  },
+  {
+    "nombre": "Claudia Hernández Díaz",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "claudia.hernandez2@ejemplo.com"
+  },
+  {
+    "nombre": "Emilio Salazar Martínez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "emilio.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Sebastián Diego Cortés García",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "sebastian.cortes2@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Jorge Romero Torres",
+    "unidad organizativa": "Logística",
+    "correo electronico": "adriana.romero2@ejemplo.com"
+  },
+  {
+    "nombre": "Jorge Verónica Aguilar Navarro",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "jorge.aguilar@ejemplo.com"
+  },
+  {
+    "nombre": "Patricia Lucía Guzmán González",
+    "unidad organizativa": "Informática",
+    "correo electronico": "patricia.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Elena Domínguez Medina",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "elena.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Guzmán Calderón",
+    "unidad organizativa": "Logística",
+    "correo electronico": "lucia.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "María Pérez Soto",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "maria.perez2@ejemplo.com"
+  },
+  {
+    "nombre": "Luis Delgado Moreno",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "luis.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Carolina Velázquez Martínez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "arturo.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Diego Ruiz Navarro",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "diego.ruiz@ejemplo.com"
+  },
+  {
+    "nombre": "Luis Diana Cruz Delgado",
+    "unidad organizativa": "Logística",
+    "correo electronico": "luis.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Pérez Castillo",
+    "unidad organizativa": "Informática",
+    "correo electronico": "adriana.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Eduardo Renata Soto Ramírez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "eduardo.soto@ejemplo.com"
+  },
+  {
+    "nombre": "Andrés Ruiz Rodríguez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "andres.ruiz@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Salazar López",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "manuel.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Valentina Ramos Calderón",
+    "unidad organizativa": "Administración",
+    "correo electronico": "tomas.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "Raúl Rivera Cruz",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "raul.rivera2@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia Guzmán Ruiz",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "natalia.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Andrés Cortés Mendoza",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "andres.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Diana Cruz Díaz",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "diana.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Luis Carolina Cortés García",
+    "unidad organizativa": "Logística",
+    "correo electronico": "luis.cortes2@ejemplo.com"
+  },
+  {
+    "nombre": "Rodrigo Álvarez García",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "rodrigo.alvarez@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Mendoza Morales",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "fernanda.mendoza2@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Miguel Ruiz Gutiérrez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "fernanda.ruiz@ejemplo.com"
+  },
+  {
+    "nombre": "Laura Sánchez Pérez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "laura.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Fernando Iván Morales Jiménez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "fernando.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Fernando Hernández Cruz",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "fernando.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Emilio Cruz Romero",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "emilio.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Andrea Soto Vázquez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "andrea.soto@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo José González González",
+    "unidad organizativa": "Logística",
+    "correo electronico": "arturo.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Arturo Sánchez González",
+    "unidad organizativa": "Informática",
+    "correo electronico": "tomas.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Juan González Delgado",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "juan.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Claudia Gutiérrez Sánchez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "claudia.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Alejandro Flores Reyes",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "alejandro.flores@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Jiménez Ríos",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "veronica.jimenez@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Ramírez Pérez",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "tomas.ramirez@ejemplo.com"
+  },
+  {
+    "nombre": "Héctor Hernández Morales",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "hector.hernandez2@ejemplo.com"
+  },
+  {
+    "nombre": "Daniela Cortés Guzmán",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "daniela.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Eduardo Ramírez Rojas",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "eduardo.ramirez@ejemplo.com"
+  },
+  {
+    "nombre": "Andrés Rodrigo Cortés López",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "andres.cortes2@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Jiménez Salazar",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "arturo.jimenez2@ejemplo.com"
+  },
+  {
+    "nombre": "Eduardo Claudia Ruiz Flores",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "eduardo.ruiz@ejemplo.com"
+  },
+  {
+    "nombre": "Sebastián Castillo Cortés",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "sebastian.castillo@ejemplo.com"
+  },
+  {
+    "nombre": "Silvia Moreno Martínez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "silvia.moreno@ejemplo.com"
+  },
+  {
+    "nombre": "Gerardo Sánchez Jiménez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "gerardo.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Sebastián Rodrigo Álvarez Ruiz",
+    "unidad organizativa": "Logística",
+    "correo electronico": "sebastian.alvarez3@ejemplo.com"
+  },
+  {
+    "nombre": "Andrea Pérez Jiménez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "andrea.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Rosa Juárez Guzmán",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "rosa.juarez@ejemplo.com"
+  },
+  {
+    "nombre": "María García Morales",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "maria.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "María Vargas Chávez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "maria.vargas@ejemplo.com"
+  },
+  {
+    "nombre": "Claudia Rivera González",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "claudia.rivera@ejemplo.com"
+  },
+  {
+    "nombre": "Silvia Laura Calderón Romero",
+    "unidad organizativa": "Administración",
+    "correo electronico": "silvia.calderon@ejemplo.com"
+  },
+  {
+    "nombre": "Fernando Jimena Velázquez Ramos",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "fernando.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Iván José Vázquez Moreno",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "ivan.vazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Miguel Navarro Díaz",
+    "unidad organizativa": "Administración",
+    "correo electronico": "miguel.navarro@ejemplo.com"
+  },
+  {
+    "nombre": "Carolina López Velázquez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "carolina.lopez@ejemplo.com"
+  },
+  {
+    "nombre": "Isabella Delgado Castro",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "isabella.delgado2@ejemplo.com"
+  },
+  {
+    "nombre": "Andrés Ramírez Ramos",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "andres.ramirez2@ejemplo.com"
+  },
+  {
+    "nombre": "Elena Cruz Flores",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "elena.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Raúl López Pérez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "raul.lopez@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Salazar Pérez",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "monica.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Rojas Martínez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "adriana.rojas@ejemplo.com"
+  },
+  {
+    "nombre": "Pedro Ríos Ramírez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "pedro.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Jiménez Morales",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "monica.jimenez@ejemplo.com"
+  },
+  {
+    "nombre": "Sebastián Álvarez González",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "sebastian.alvarez4@ejemplo.com"
+  },
+  {
+    "nombre": "Renata Adriana Ortiz López",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "renata.ortiz@ejemplo.com"
+  },
+  {
+    "nombre": "Pedro Óscar Morales Juárez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "pedro.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Gabriela Soto Cortés",
+    "unidad organizativa": "Administración",
+    "correo electronico": "gabriela.soto@ejemplo.com"
+  },
+  {
+    "nombre": "Renata Gómez Díaz",
+    "unidad organizativa": "Informática",
+    "correo electronico": "renata.gomez@ejemplo.com"
+  },
+  {
+    "nombre": "Óscar Pérez Ramos",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "oscar.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena Mateo Rodríguez Castillo",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "jimena.rodriguez2@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Beatriz Álvarez Vázquez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "fernanda.alvarez@ejemplo.com"
+  },
+  {
+    "nombre": "Laura Hernández González",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "laura.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Raúl Pérez Jiménez",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "raul.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Rivera Ramos",
+    "unidad organizativa": "Administración",
+    "correo electronico": "monica.rivera@ejemplo.com"
+  },
+  {
+    "nombre": "Javier Ramos Ortiz",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "javier.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "Camila Rivera Pérez",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "camila.rivera@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia Cortés Díaz",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "natalia.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Andrés Torres Morales",
+    "unidad organizativa": "Logística",
+    "correo electronico": "arturo.torres@ejemplo.com"
+  },
+  {
+    "nombre": "Rosa Guzmán Guzmán",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "rosa.guzman@ejemplo.com"
+  },
+  {
+    "nombre": "Jorge Gerardo López Herrera",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "jorge.lopez2@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena Sánchez Martínez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "jimena.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Fernando López Torres",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "fernando.lopez@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Romero Jiménez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "fernanda.romero2@ejemplo.com"
+  },
+  {
+    "nombre": "Luis Soto Herrera",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "luis.soto@ejemplo.com"
+  },
+  {
+    "nombre": "Rosa Guzmán Navarro",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "rosa.guzman2@ejemplo.com"
+  },
+  {
+    "nombre": "Jorge Morales Juárez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "jorge.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Diego Calderón Reyes",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "diego.calderon@ejemplo.com"
+  },
+  {
+    "nombre": "Mariana Moreno Hernández",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "mariana.moreno@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Morales González",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "fernanda.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Gerardo Rivera García",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "gerardo.rivera@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Jimena Martínez Ramírez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "tomas.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena Soto Chávez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "jimena.soto@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Valentina Martínez Flores",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "ana.martinez2@ejemplo.com"
+  },
+  {
+    "nombre": "José Herrera Pérez",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "jose.herrera2@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena Sofía Pérez Flores",
+    "unidad organizativa": "Logística",
+    "correo electronico": "jimena.perez3@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena Laura Rojas Gómez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "jimena.rojas@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Roberto Domínguez Vázquez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "lucia.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Emilio Hernández Rojas",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "emilio.hernandez2@ejemplo.com"
+  },
+  {
+    "nombre": "Luis Isabella Calderón Rivera",
+    "unidad organizativa": "Administración",
+    "correo electronico": "luis.calderon@ejemplo.com"
+  },
+  {
+    "nombre": "Luis Ana Ríos Ramírez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "luis.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Daniela Juárez Gómez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "daniela.juarez2@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena Vargas Cortés",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "jimena.vargas@ejemplo.com"
+  },
+  {
+    "nombre": "Iván Hugo Castillo Ríos",
+    "unidad organizativa": "Administración",
+    "correo electronico": "ivan.castillo@ejemplo.com"
+  },
+  {
+    "nombre": "Alejandro Aguilar Flores",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "alejandro.aguilar@ejemplo.com"
+  },
+  {
+    "nombre": "Andrés Flores Jiménez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "andres.flores@ejemplo.com"
+  },
+  {
+    "nombre": "José Santiago Soto Mendoza",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "jose.soto@ejemplo.com"
+  },
+  {
+    "nombre": "Andrés Medina Moreno",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "andres.medina@ejemplo.com"
+  },
+  {
+    "nombre": "Emilio García Moreno",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "emilio.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Patricia Castro Rodríguez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "patricia.castro@ejemplo.com"
+  },
+  {
+    "nombre": "Juan Martínez Navarro",
+    "unidad organizativa": "Informática",
+    "correo electronico": "juan.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Pérez García",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "manuel.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Óscar Fernanda Castillo Vargas",
+    "unidad organizativa": "Logística",
+    "correo electronico": "oscar.castillo@ejemplo.com"
+  },
+  {
+    "nombre": "Alejandro Tomás Gómez Torres",
+    "unidad organizativa": "Administración",
+    "correo electronico": "alejandro.gomez@ejemplo.com"
+  },
+  {
+    "nombre": "Laura Morales Ramos",
+    "unidad organizativa": "Administración",
+    "correo electronico": "laura.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Jimena Gabriela Álvarez Sánchez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "jimena.alvarez@ejemplo.com"
+  },
+  {
+    "nombre": "Elena Pérez Ramos",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "elena.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Regina Mendoza Flores",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "regina.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Ricardo Chávez Pérez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "ana.chavez@ejemplo.com"
+  },
+  {
+    "nombre": "Valentina Roberto Soto Ramírez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "valentina.soto@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Paola Castro Gómez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "lucia.castro@ejemplo.com"
+  },
+  {
+    "nombre": "Mariana Juárez Mendoza",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "mariana.juarez2@ejemplo.com"
+  },
+  {
+    "nombre": "Hugo Cortés Rojas",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "hugo.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Camila Verónica Jiménez Mendoza",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "camila.jimenez2@ejemplo.com"
+  },
+  {
+    "nombre": "Andrés Velázquez Rojas",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "andres.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Renata Calderón Domínguez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "fernanda.calderon2@ejemplo.com"
+  },
+  {
+    "nombre": "Carlos Herrera Salazar",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "carlos.herrera@ejemplo.com"
+  },
+  {
+    "nombre": "Fernando Ramos Ramos",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "fernando.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Ramos Vargas",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "monica.ramos2@ejemplo.com"
+  },
+  {
+    "nombre": "Renata Beatriz Herrera Mendoza",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "renata.herrera2@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Domínguez Martínez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "veronica.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Velázquez Pérez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "lucia.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Hernández Soto",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "manuel.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Raúl Morales Reyes",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "raul.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia Silvia Domínguez Torres",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "natalia.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Raúl Sofía Herrera Ortiz",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "raul.herrera@ejemplo.com"
+  },
+  {
+    "nombre": "Alejandro Chávez Ruiz",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "alejandro.chavez2@ejemplo.com"
+  },
+  {
+    "nombre": "Iván Velázquez Chávez",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "ivan.velazquez2@ejemplo.com"
+  },
+  {
+    "nombre": "Carolina Guzmán Castillo",
+    "unidad organizativa": "Administración",
+    "correo electronico": "carolina.guzman2@ejemplo.com"
+  },
+  {
+    "nombre": "Alejandro Romero Navarro",
+    "unidad organizativa": "Informática",
+    "correo electronico": "alejandro.romero@ejemplo.com"
+  },
+  {
+    "nombre": "María Romero Vázquez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "maria.romero@ejemplo.com"
+  },
+  {
+    "nombre": "Iván Hugo Moreno Vázquez",
+    "unidad organizativa": "Administración",
+    "correo electronico": "ivan.moreno2@ejemplo.com"
+  },
+  {
+    "nombre": "Elena Andrea Castro Díaz",
+    "unidad organizativa": "Logística",
+    "correo electronico": "elena.castro@ejemplo.com"
+  },
+  {
+    "nombre": "Miguel Renata Ortiz García",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "miguel.ortiz@ejemplo.com"
+  },
+  {
+    "nombre": "Iván Cruz Romero",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "ivan.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Andrés Domínguez Reyes",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "andres.dominguez@ejemplo.com"
+  },
+  {
+    "nombre": "Diana Camila Ramírez Moreno",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "diana.ramirez2@ejemplo.com"
+  },
+  {
+    "nombre": "Camila Reyes Castillo",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "camila.reyes@ejemplo.com"
+  },
+  {
+    "nombre": "Ricardo Rojas Jiménez",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "ricardo.rojas@ejemplo.com"
+  },
+  {
+    "nombre": "Camila Mariana Gómez Herrera",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "camila.gomez2@ejemplo.com"
+  },
+  {
+    "nombre": "Sofía José Rodríguez López",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "sofia.rodriguez@ejemplo.com"
+  },
+  {
+    "nombre": "Ricardo Gómez Domínguez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "ricardo.gomez2@ejemplo.com"
+  },
+  {
+    "nombre": "Beatriz Mateo Jiménez Álvarez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "beatriz.jimenez@ejemplo.com"
+  },
+  {
+    "nombre": "Ana Gómez Ríos",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "ana.gomez2@ejemplo.com"
+  },
+  {
+    "nombre": "Jorge Torres Morales",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "jorge.torres@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Ortiz Navarro",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "arturo.ortiz@ejemplo.com"
+  },
+  {
+    "nombre": "Rodrigo González Cruz",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "rodrigo.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Laura Torres Juárez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "laura.torres2@ejemplo.com"
+  },
+  {
+    "nombre": "Laura Gómez Calderón",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "laura.gomez@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia Velázquez Delgado",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "natalia.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Roberto Flores Jiménez",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "roberto.flores@ejemplo.com"
+  },
+  {
+    "nombre": "Juan Morales Ruiz",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "juan.morales@ejemplo.com"
+  },
+  {
+    "nombre": "Gerardo Gutiérrez Calderón",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "gerardo.gutierrez@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Luis Navarro Moreno",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "tomas.navarro@ejemplo.com"
+  },
+  {
+    "nombre": "Rodrigo Mateo García Herrera",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "rodrigo.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Rosa Vázquez Domínguez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "rosa.vazquez2@ejemplo.com"
+  },
+  {
+    "nombre": "Emilio Jiménez Gómez",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "emilio.jimenez@ejemplo.com"
+  },
+  {
+    "nombre": "Regina Fernanda Rodríguez Ortiz",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "regina.rodriguez@ejemplo.com"
+  },
+  {
+    "nombre": "José Jorge Velázquez González",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "jose.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Domínguez Ramos",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "adriana.dominguez3@ejemplo.com"
+  },
+  {
+    "nombre": "Diana Castro Álvarez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "diana.castro@ejemplo.com"
+  },
+  {
+    "nombre": "Mariana Javier Medina Mendoza",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "mariana.medina@ejemplo.com"
+  },
+  {
+    "nombre": "Gabriela Torres Ortiz",
+    "unidad organizativa": "Informática",
+    "correo electronico": "gabriela.torres@ejemplo.com"
+  },
+  {
+    "nombre": "Beatriz Adriana Calderón Salazar",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "beatriz.calderon@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia Eduardo Ramírez Flores",
+    "unidad organizativa": "Informática",
+    "correo electronico": "natalia.ramirez2@ejemplo.com"
+  },
+  {
+    "nombre": "Regina López Rivera",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "regina.lopez@ejemplo.com"
+  },
+  {
+    "nombre": "Valentina Paola Flores Guzmán",
+    "unidad organizativa": "Informática",
+    "correo electronico": "valentina.flores@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo González Velázquez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "arturo.gonzalez2@ejemplo.com"
+  },
+  {
+    "nombre": "Héctor Reyes Medina",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "hector.reyes@ejemplo.com"
+  },
+  {
+    "nombre": "Gabriela Delgado Castro",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "gabriela.delgado2@ejemplo.com"
+  },
+  {
+    "nombre": "Gerardo Arturo Pérez Herrera",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "gerardo.perez@ejemplo.com"
+  },
+  {
+    "nombre": "Héctor Javier Salazar Sánchez",
+    "unidad organizativa": "Atención al público",
+    "correo electronico": "hector.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Díaz Calderón",
+    "unidad organizativa": "Logística",
+    "correo electronico": "arturo.diaz2@ejemplo.com"
+  },
+  {
+    "nombre": "Diego Hernández González",
+    "unidad organizativa": "Administración",
+    "correo electronico": "diego.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Juan Manuel Hernández Ruiz",
+    "unidad organizativa": "Informática",
+    "correo electronico": "juan.hernandez@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Aguilar Navarro",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "arturo.aguilar2@ejemplo.com"
+  },
+  {
+    "nombre": "Arturo Emilio Rojas Domínguez",
+    "unidad organizativa": "Informática",
+    "correo electronico": "arturo.rojas@ejemplo.com"
+  },
+  {
+    "nombre": "Sebastián Álvarez Ramírez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "sebastian.alvarez5@ejemplo.com"
+  },
+  {
+    "nombre": "Fernando Hugo Delgado Rivera",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "fernando.delgado2@ejemplo.com"
+  },
+  {
+    "nombre": "Verónica Diego Castro González",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "veronica.castro2@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Andrés Salazar Medina",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "lucia.salazar@ejemplo.com"
+  },
+  {
+    "nombre": "Diana Reyes Castro",
+    "unidad organizativa": "Informática",
+    "correo electronico": "diana.reyes@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Andrés Reyes Gómez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "tomas.reyes@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Camila Romero Reyes",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "lucia.romero@ejemplo.com"
+  },
+  {
+    "nombre": "Alejandro Sánchez Rojas",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "alejandro.sanchez@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Cortés Ramos",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "monica.cortes@ejemplo.com"
+  },
+  {
+    "nombre": "Alejandro Renata Mendoza Aguilar",
+    "unidad organizativa": "Logística",
+    "correo electronico": "alejandro.mendoza@ejemplo.com"
+  },
+  {
+    "nombre": "Fernanda Gutiérrez Hernández",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "fernanda.gutierrez3@ejemplo.com"
+  },
+  {
+    "nombre": "Pedro Claudia Juárez Domínguez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "pedro.juarez2@ejemplo.com"
+  },
+  {
+    "nombre": "Patricia Mariana Reyes Ríos",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "patricia.reyes@ejemplo.com"
+  },
+  {
+    "nombre": "Juan García López",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "juan.garcia3@ejemplo.com"
+  },
+  {
+    "nombre": "Carlos González Torres",
+    "unidad organizativa": "Logística",
+    "correo electronico": "carlos.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Diego Jiménez González",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "diego.jimenez@ejemplo.com"
+  },
+  {
+    "nombre": "Roberto Diego Rodríguez Ortiz",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "roberto.rodriguez2@ejemplo.com"
+  },
+  {
+    "nombre": "Paola Aguilar Rodríguez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "paola.aguilar@ejemplo.com"
+  },
+  {
+    "nombre": "Jorge Rivera Gómez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "jorge.rivera@ejemplo.com"
+  },
+  {
+    "nombre": "Patricia Tomás Flores Juárez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "patricia.flores@ejemplo.com"
+  },
+  {
+    "nombre": "Juan Gómez Hernández",
+    "unidad organizativa": "Administración",
+    "correo electronico": "juan.gomez@ejemplo.com"
+  },
+  {
+    "nombre": "Hugo Rosa Reyes Flores",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "hugo.reyes@ejemplo.com"
+  },
+  {
+    "nombre": "Jorge Andrea Cruz Jiménez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "jorge.cruz@ejemplo.com"
+  },
+  {
+    "nombre": "Héctor Rojas Salazar",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "hector.rojas@ejemplo.com"
+  },
+  {
+    "nombre": "Gabriela Aguilar González",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "gabriela.aguilar@ejemplo.com"
+  },
+  {
+    "nombre": "Pedro González Ramos",
+    "unidad organizativa": "Informática",
+    "correo electronico": "pedro.gonzalez@ejemplo.com"
+  },
+  {
+    "nombre": "Ricardo Ramírez Vázquez",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "ricardo.ramirez@ejemplo.com"
+  },
+  {
+    "nombre": "Isabella Martínez Gutiérrez",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "isabella.martinez@ejemplo.com"
+  },
+  {
+    "nombre": "Santiago Velázquez Ramos",
+    "unidad organizativa": "Cultura",
+    "correo electronico": "santiago.velazquez@ejemplo.com"
+  },
+  {
+    "nombre": "Sebastián Rojas Hernández",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "sebastian.rojas@ejemplo.com"
+  },
+  {
+    "nombre": "Regina Ríos Castro",
+    "unidad organizativa": "Logística",
+    "correo electronico": "regina.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Javier Ramírez Morales",
+    "unidad organizativa": "Administración",
+    "correo electronico": "javier.ramirez@ejemplo.com"
+  },
+  {
+    "nombre": "Luis Renata Romero Medina",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "luis.romero@ejemplo.com"
+  },
+  {
+    "nombre": "Alejandro Francisco García Flores",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "alejandro.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Renata Hernández Rodríguez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "renata.hernandez2@ejemplo.com"
+  },
+  {
+    "nombre": "Miguel Díaz Gómez",
+    "unidad organizativa": "Finanzas",
+    "correo electronico": "miguel.diaz@ejemplo.com"
+  },
+  {
+    "nombre": "Natalia Rojas Aguilar",
+    "unidad organizativa": "Jurídico",
+    "correo electronico": "natalia.rojas@ejemplo.com"
+  },
+  {
+    "nombre": "Mónica Álvarez Hernández",
+    "unidad organizativa": "Comunicaciones",
+    "correo electronico": "monica.alvarez@ejemplo.com"
+  },
+  {
+    "nombre": "Tomás Ríos Rodríguez",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "tomas.rios@ejemplo.com"
+  },
+  {
+    "nombre": "Patricia Andrea Juárez Juárez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "patricia.juarez@ejemplo.com"
+  },
+  {
+    "nombre": "José Tomás Soto Soto",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "jose.soto2@ejemplo.com"
+  },
+  {
+    "nombre": "Sofía García González",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "sofia.garcia@ejemplo.com"
+  },
+  {
+    "nombre": "Manuel Roberto Herrera Juárez",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "manuel.herrera2@ejemplo.com"
+  },
+  {
+    "nombre": "Beatriz Sánchez Ríos",
+    "unidad organizativa": "Ventas",
+    "correo electronico": "beatriz.sanchez2@ejemplo.com"
+  },
+  {
+    "nombre": "Adriana Ramírez Martínez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "adriana.ramirez3@ejemplo.com"
+  },
+  {
+    "nombre": "Sofía Ramos Hernández",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "sofia.ramos@ejemplo.com"
+  },
+  {
+    "nombre": "Rosa Tomás Navarro González",
+    "unidad organizativa": "Operaciones",
+    "correo electronico": "rosa.navarro@ejemplo.com"
+  },
+  {
+    "nombre": "Laura Emilio Torres Flores",
+    "unidad organizativa": "Informática",
+    "correo electronico": "laura.torres3@ejemplo.com"
+  },
+  {
+    "nombre": "Silvia Delgado Domínguez",
+    "unidad organizativa": "Recursos Humanos",
+    "correo electronico": "silvia.delgado@ejemplo.com"
+  },
+  {
+    "nombre": "Rodrigo Flores Jiménez",
+    "unidad organizativa": "Logística",
+    "correo electronico": "rodrigo.flores@ejemplo.com"
+  },
+  {
+    "nombre": "Daniela Sebastián Rojas López",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "daniela.rojas2@ejemplo.com"
+  },
+  {
+    "nombre": "Lucía Francisco Cruz Castillo",
+    "unidad organizativa": "Eventos",
+    "correo electronico": "lucia.cruz@ejemplo.com"
+  }
+]
